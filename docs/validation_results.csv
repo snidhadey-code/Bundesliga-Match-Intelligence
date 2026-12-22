@@ -1,0 +1,11 @@
+check_name,issue_count,severity,status,details,checked_at
+Match count reconciliation,0,ERROR,PASS,,2026-12-21T21:05:45.708983
+Goal count reconciliation,0,ERROR,PASS,,2026-12-21T21:05:45.724295
+Duplicate match IDs,0,ERROR,PASS,,2026-12-21T21:05:45.730895
+Duplicate goal IDs,0,ERROR,PASS,,2026-12-21T21:05:45.741937
+Duplicate team IDs,0,ERROR,PASS,,2026-12-21T21:05:45.747624
+Orphan goal records,0,ERROR,PASS,,2026-12-21T21:05:45.761429
+Missing goal minutes,3361,WARNING,WARNING,,2026-12-21T21:05:45.764397
+Invalid goal minutes,1,WARNING,WARNING,,2026-12-21T21:05:45.768346
+Negative goal scores,0,ERROR,PASS,,2026-12-21T21:05:45.774452
+Missing goal scores,1,WARNING,WARNING,,2026-12-21T21:05:45.777115

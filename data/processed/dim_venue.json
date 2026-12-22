@@ -1,0 +1,1372 @@
+[
+  {
+    "venue_id": 34,
+    "city": "München",
+    "stadium": "Allianz Arena"
+  },
+  {
+    "venue_id": 24,
+    "city": "Sinsheim",
+    "stadium": "Rhein Neckar Arena"
+  },
+  {
+    "venue_id": 32,
+    "city": "Mönchengladbach",
+    "stadium": "Borussia Park"
+  },
+  {
+    "venue_id": 31,
+    "city": "Köln",
+    "stadium": "Rhein Energie Stadion "
+  },
+  {
+    "venue_id": 26,
+    "city": "Freiburg",
+    "stadium": "badenova Stadion"
+  },
+  {
+    "venue_id": 29,
+    "city": "Hannover",
+    "stadium": "AWD Arena"
+  },
+  {
+    "venue_id": 362,
+    "city": "Hamburg",
+    "stadium": "Imtech-Arena"
+  },
+  {
+    "venue_id": 23,
+    "city": "Mainz",
+    "stadium": "Bruchwegstadion"
+  },
+  {
+    "venue_id": 35,
+    "city": "Dortmund",
+    "stadium": "Signal Iduna Park"
+  },
+  {
+    "venue_id": 83,
+    "city": "Kaiserslautern",
+    "stadium": "Fritz Walter Stadion"
+  },
+  {
+    "venue_id": 33,
+    "city": "Gelsenkirchen",
+    "stadium": "Veltins Arena"
+  },
+  {
+    "venue_id": 36,
+    "city": "Bremen",
+    "stadium": "Weserstadion"
+  },
+  {
+    "venue_id": 20,
+    "city": "Wolfsburg",
+    "stadium": "Volkswagen Arena "
+  },
+  {
+    "venue_id": 30,
+    "city": "Frankfurt",
+    "stadium": "Commerzbank Arena"
+  },
+  {
+    "venue_id": 21,
+    "city": "Nürnberg",
+    "stadium": "easyCredit Stadion"
+  },
+  {
+    "venue_id": 73,
+    "city": "Hamburg",
+    "stadium": "Millerntor-Stadion"
+  },
+  {
+    "venue_id": 28,
+    "city": "Leverkusen",
+    "stadium": "BayArena"
+  },
+  {
+    "venue_id": 37,
+    "city": "Stuttgart",
+    "stadium": "Mercedes Benz Arena "
+  },
+  {
+    "venue_id": 185,
+    "city": "Sinsheim",
+    "stadium": "Rhein-Neckar-Arena"
+  },
+  {
+    "venue_id": 52,
+    "city": "",
+    "stadium": ""
+  },
+  {
+    "venue_id": 188,
+    "city": "Hoffenheim",
+    "stadium": "Rhein-Neckar-Arena"
+  },
+  {
+    "venue_id": 27,
+    "city": "Hamburg",
+    "stadium": "HSH Nordbank Arena "
+  },
+  {
+    "venue_id": 186,
+    "city": "Mainz",
+    "stadium": "Stadion am Bruchweg"
+  },
+  {
+    "venue_id": 178,
+    "city": "München",
+    "stadium": "Allianz-Arena"
+  },
+  {
+    "venue_id": 404,
+    "city": "Hamburg ",
+    "stadium": "Imtech Arena"
+  },
+  {
+    "venue_id": 171,
+    "city": "Hamburg",
+    "stadium": "Millerntor"
+  },
+  {
+    "venue_id": 22,
+    "city": "Berlin",
+    "stadium": "Olympiastadion"
+  },
+  {
+    "venue_id": 89,
+    "city": "Aachen",
+    "stadium": "Tivoli"
+  },
+  {
+    "venue_id": 356,
+    "city": "Frankfurt",
+    "stadium": "Frankfurter Volksbank-Stadion"
+  },
+  {
+    "venue_id": 64,
+    "city": "Paderborn",
+    "stadium": "Energieteam Arena"
+  },
+  {
+    "venue_id": 354,
+    "city": "Ingolstadt",
+    "stadium": "Audi-Sportpark"
+  },
+  {
+    "venue_id": 84,
+    "city": "Cottbus",
+    "stadium": "Stadion der Freundschaft"
+  },
+  {
+    "venue_id": 78,
+    "city": "Fürth",
+    "stadium": "Playmobilstadion"
+  },
+  {
+    "venue_id": 357,
+    "city": "Osnabrück",
+    "stadium": "Osnatel-Arena"
+  },
+  {
+    "venue_id": 190,
+    "city": "Bochum",
+    "stadium": "Rewirpower-Stadion"
+  },
+  {
+    "venue_id": 164,
+    "city": "Augsburg",
+    "stadium": "Impuls-Arena"
+  },
+  {
+    "venue_id": 10,
+    "city": "Aue",
+    "stadium": "Erzgebirgsstadion "
+  },
+  {
+    "venue_id": 72,
+    "city": "Oberhausen",
+    "stadium": "Stadion Niederrhein"
+  },
+  {
+    "venue_id": 79,
+    "city": "Duisburg",
+    "stadium": "MSV Arena"
+  },
+  {
+    "venue_id": 82,
+    "city": "Berlin",
+    "stadium": "Alte Försterei"
+  },
+  {
+    "venue_id": 170,
+    "city": "Bielefeld",
+    "stadium": "Schüco-Arena"
+  },
+  {
+    "venue_id": 74,
+    "city": "Karlsruhe",
+    "stadium": "Wildparkstadion"
+  },
+  {
+    "venue_id": 167,
+    "city": "Düsseldorf",
+    "stadium": "Esprit-Arena"
+  },
+  {
+    "venue_id": 165,
+    "city": "Paderborn",
+    "stadium": "Energieteam-Arena"
+  },
+  {
+    "venue_id": 180,
+    "city": "Duisburg",
+    "stadium": "MSV-Arena"
+  },
+  {
+    "venue_id": 366,
+    "city": "Fürth",
+    "stadium": "Trolli-Arena"
+  },
+  {
+    "venue_id": 85,
+    "city": "Bielefeld",
+    "stadium": "Schüco Arena"
+  },
+  {
+    "venue_id": 87,
+    "city": "Augsburg",
+    "stadium": "impuls Arena"
+  },
+  {
+    "venue_id": 169,
+    "city": "Oberhausen",
+    "stadium": "Niederrheinstadion"
+  },
+  {
+    "venue_id": 25,
+    "city": "Bochum",
+    "stadium": "rewirpower Stadion"
+  },
+  {
+    "venue_id": 13,
+    "city": "Osnabrück",
+    "stadium": "osnatel Arena "
+  },
+  {
+    "venue_id": 182,
+    "city": "Berlin",
+    "stadium": "Stadion an der Alten Försterei"
+  },
+  {
+    "venue_id": 405,
+    "city": "Bochum",
+    "stadium": "Ruhrstadion"
+  },
+  {
+    "venue_id": 53,
+    "city": "Düsseldorf",
+    "stadium": "ESPRIT Arena"
+  },
+  {
+    "venue_id": 409,
+    "city": "Bochum",
+    "stadium": "rewirpowerSTADION"
+  },
+  {
+    "venue_id": 67,
+    "city": "Frankfurt/Main",
+    "stadium": "Frankfurter VB Stadion"
+  },
+  {
+    "venue_id": 184,
+    "city": "Dortmund",
+    "stadium": "Signal-Iduna-Park"
+  },
+  {
+    "venue_id": 426,
+    "city": "Stuttgart",
+    "stadium": "Mercedes-Benz-Arena"
+  },
+  {
+    "venue_id": 427,
+    "city": "Köln",
+    "stadium": "Rhein-Energie-Stadion"
+  },
+  {
+    "venue_id": 428,
+    "city": "Augsburg",
+    "stadium": "SGL-Arena"
+  },
+  {
+    "venue_id": 425,
+    "city": "Hannover",
+    "stadium": "AWD-Arena"
+  },
+  {
+    "venue_id": 429,
+    "city": "Mainz",
+    "stadium": "Coface-Arena"
+  },
+  {
+    "venue_id": 403,
+    "city": "Gelsenkirchen",
+    "stadium": "Veltins-Arena"
+  },
+  {
+    "venue_id": 432,
+    "city": "Nürnberg",
+    "stadium": "Easy-Credit-Stadion"
+  },
+  {
+    "venue_id": 433,
+    "city": "Freiburg",
+    "stadium": "Badenova-Stadion"
+  },
+  {
+    "venue_id": 434,
+    "city": "Hoffenheim",
+    "stadium": "Wirsol Rhein-Neckar-Arena"
+  },
+  {
+    "venue_id": 435,
+    "city": "Wolfsburg",
+    "stadium": "Volkswagen-Arena"
+  },
+  {
+    "venue_id": 436,
+    "city": "Gladbach",
+    "stadium": "Stadion im Borussia-Park"
+  },
+  {
+    "venue_id": 437,
+    "city": "Kaiserslautern",
+    "stadium": "Fritz-Walter-Stadion"
+  },
+  {
+    "venue_id": 445,
+    "city": "Mönchengladbach",
+    "stadium": "Stadion im Borussia-Park"
+  },
+  {
+    "venue_id": 421,
+    "city": "Stadt",
+    "stadium": "Stadion"
+  },
+  {
+    "venue_id": 465,
+    "city": "Mainz",
+    "stadium": "Coface Arena"
+  },
+  {
+    "venue_id": 153,
+    "city": "Mainz",
+    "stadium": ""
+  },
+  {
+    "venue_id": 486,
+    "city": "Nürnberg",
+    "stadium": "easyCredit-Stadion"
+  },
+  {
+    "venue_id": 490,
+    "city": "Freiburg",
+    "stadium": "Mega Solar Stadion"
+  },
+  {
+    "venue_id": 491,
+    "city": "München",
+    "stadium": "Alianz Arena"
+  },
+  {
+    "venue_id": 492,
+    "city": "Bremen",
+    "stadium": "Weser-Stadion"
+  },
+  {
+    "venue_id": 493,
+    "city": "Stuttgart",
+    "stadium": "Mercedes-Benz Arena"
+  },
+  {
+    "venue_id": 444,
+    "city": "Mönchengladbach",
+    "stadium": "Borussia-Park"
+  },
+  {
+    "venue_id": 494,
+    "city": "Augsburg",
+    "stadium": "SGL Arena"
+  },
+  {
+    "venue_id": 495,
+    "city": "Köln",
+    "stadium": "ReinEnergieStadion"
+  },
+  {
+    "venue_id": 516,
+    "city": "Freiburg",
+    "stadium": "MAGE SOLAR Stadion"
+  },
+  {
+    "venue_id": 511,
+    "city": "Sinsheim",
+    "stadium": "WIRSOL Rhein-Neckar-Arena"
+  },
+  {
+    "venue_id": 508,
+    "city": "Stuttgart",
+    "stadium": "Gottlieb-Daimler-Stadion"
+  },
+  {
+    "venue_id": 509,
+    "city": "Köln",
+    "stadium": "RheinEnergieStadion "
+  },
+  {
+    "venue_id": 517,
+    "city": "",
+    "stadium": "Wirsol Rhein-Neckar-Arena"
+  },
+  {
+    "venue_id": 81,
+    "city": "Rostock",
+    "stadium": "DKB-Arena"
+  },
+  {
+    "venue_id": 350,
+    "city": "Braunschweig",
+    "stadium": "Eintracht-Stadion"
+  },
+  {
+    "venue_id": 412,
+    "city": "Duisburg",
+    "stadium": "Schauinsland-Reisen-Arena"
+  },
+  {
+    "venue_id": 420,
+    "city": "Cottbus",
+    "stadium": ""
+  },
+  {
+    "venue_id": 423,
+    "city": "Dresden",
+    "stadium": "Glücksgas-Stadion"
+  },
+  {
+    "venue_id": 183,
+    "city": "Frankfurt",
+    "stadium": "Commerzbank-Arena"
+  },
+  {
+    "venue_id": 359,
+    "city": "Braunschweig",
+    "stadium": "Eintracht-Stadion an der Hamburger Strasse"
+  },
+  {
+    "venue_id": 484,
+    "city": "Duisburg",
+    "stadium": "Wedaustadion"
+  },
+  {
+    "venue_id": 485,
+    "city": "München",
+    "stadium": "AA"
+  },
+  {
+    "venue_id": 498,
+    "city": "Frankfurt",
+    "stadium": "Frankfurter Voksbankstadion"
+  },
+  {
+    "venue_id": 515,
+    "city": "",
+    "stadium": "Trolli ARENA"
+  },
+  {
+    "venue_id": 514,
+    "city": "",
+    "stadium": "ESPRIT arena"
+  },
+  {
+    "venue_id": 513,
+    "city": "Berlin",
+    "stadium": ""
+  },
+  {
+    "venue_id": 649,
+    "city": "Stadt",
+    "stadium": "Stadion im Borussia-Park"
+  },
+  {
+    "venue_id": 643,
+    "city": "",
+    "stadium": "Mercedes-Benz-Arena"
+  },
+  {
+    "venue_id": 644,
+    "city": "",
+    "stadium": "AWD-Arena"
+  },
+  {
+    "venue_id": 646,
+    "city": "",
+    "stadium": "MAGE SOLAR Stadion"
+  },
+  {
+    "venue_id": 648,
+    "city": "",
+    "stadium": "SGL-Arena"
+  },
+  {
+    "venue_id": 652,
+    "city": "Wolfsburg",
+    "stadium": "Volkswagenarena"
+  },
+  {
+    "venue_id": 653,
+    "city": "",
+    "stadium": "Allianz Arena"
+  },
+  {
+    "venue_id": 645,
+    "city": "",
+    "stadium": "Stadion im Borussia-Park"
+  },
+  {
+    "venue_id": 654,
+    "city": "Stadt",
+    "stadium": "Mercedes-Benz-Arena"
+  },
+  {
+    "venue_id": 655,
+    "city": "",
+    "stadium": "Easy-Credit-Stadion"
+  },
+  {
+    "venue_id": 656,
+    "city": "Stadt",
+    "stadium": "Imtech-Arena"
+  },
+  {
+    "venue_id": 659,
+    "city": "",
+    "stadium": "Veltins-Arena"
+  },
+  {
+    "venue_id": 664,
+    "city": "Stadt",
+    "stadium": "MAGE SOLAR Stadion"
+  },
+  {
+    "venue_id": 660,
+    "city": "",
+    "stadium": "Coface-Arena"
+  },
+  {
+    "venue_id": 661,
+    "city": "",
+    "stadium": "Trolli-Arena"
+  },
+  {
+    "venue_id": 662,
+    "city": "",
+    "stadium": "Esprit-Arena"
+  },
+  {
+    "venue_id": 665,
+    "city": "München",
+    "stadium": "Alianz-Arena"
+  },
+  {
+    "venue_id": 666,
+    "city": "Frankfurt",
+    "stadium": "Commerzbankarena"
+  },
+  {
+    "venue_id": 668,
+    "city": "Nürnberg",
+    "stadium": "Frankenstadion"
+  },
+  {
+    "venue_id": 667,
+    "city": "",
+    "stadium": "Weserstadion"
+  },
+  {
+    "venue_id": 669,
+    "city": "",
+    "stadium": "Allianz-Arena"
+  },
+  {
+    "venue_id": 670,
+    "city": "Stadt",
+    "stadium": "Volkswagen-Arena"
+  },
+  {
+    "venue_id": 676,
+    "city": "",
+    "stadium": "Westfalenstadion"
+  },
+  {
+    "venue_id": 673,
+    "city": "",
+    "stadium": "Stadion Nürnberg"
+  },
+  {
+    "venue_id": 674,
+    "city": "",
+    "stadium": "Imtech-Arena"
+  },
+  {
+    "venue_id": 671,
+    "city": "",
+    "stadium": "Commerzbank-Arena"
+  },
+  {
+    "venue_id": 385,
+    "city": "Gelsenkirchen",
+    "stadium": "Arena Auf Schalke"
+  },
+  {
+    "venue_id": 692,
+    "city": "Wolfsburg",
+    "stadium": "VW-Arena"
+  },
+  {
+    "venue_id": 693,
+    "city": "Freiburg",
+    "stadium": "Dreisamstadion"
+  },
+  {
+    "venue_id": 672,
+    "city": "",
+    "stadium": "Signal-Iduna-Park"
+  },
+  {
+    "venue_id": 709,
+    "city": "Stuttgart",
+    "stadium": " Mercedes-Benz Arena"
+  },
+  {
+    "venue_id": 710,
+    "city": "Nürnberg",
+    "stadium": "Stadion Nürnberg"
+  },
+  {
+    "venue_id": 720,
+    "city": "Nürnberg",
+    "stadium": "Städtisches Stadion"
+  },
+  {
+    "venue_id": 764,
+    "city": "Dortmund",
+    "stadium": "Signal-Iduna Park"
+  },
+  {
+    "venue_id": 776,
+    "city": "Freiburg",
+    "stadium": "Mage-Solar-Stadion"
+  },
+  {
+    "venue_id": 797,
+    "city": "Wolfsburg",
+    "stadium": "Am Elsterweg"
+  },
+  {
+    "venue_id": 798,
+    "city": "Fürth",
+    "stadium": "Trolli Arena"
+  },
+  {
+    "venue_id": 800,
+    "city": "Nürnberg",
+    "stadium": "Grundig Stadion"
+  },
+  {
+    "venue_id": 597,
+    "city": "Ingolstadt",
+    "stadium": "Audi Sportpark"
+  },
+  {
+    "venue_id": 598,
+    "city": "Aue",
+    "stadium": "Sparkassen-Erzgebirgsstadion"
+  },
+  {
+    "venue_id": 16,
+    "city": "Sandhausen",
+    "stadium": "Hardtwaldstadion"
+  },
+  {
+    "venue_id": 339,
+    "city": "Aalen",
+    "stadium": "Scholz-Arena"
+  },
+  {
+    "venue_id": 602,
+    "city": "Hamburg",
+    "stadium": "Stadion am Millerntor"
+  },
+  {
+    "venue_id": 724,
+    "city": "Regensburg",
+    "stadium": "Jahn-Stadion"
+  },
+  {
+    "venue_id": 629,
+    "city": "Frankfurt",
+    "stadium": "Frankfurter Volksbank Stadion"
+  },
+  {
+    "venue_id": 630,
+    "city": "Dresden",
+    "stadium": "Glückgas Stadion"
+  },
+  {
+    "venue_id": 789,
+    "city": "Köln",
+    "stadium": "Müngersdorfer Stadion"
+  },
+  {
+    "venue_id": 642,
+    "city": "Dresden",
+    "stadium": "Glücksgas Stadion"
+  },
+  {
+    "venue_id": 650,
+    "city": "",
+    "stadium": "Ruhrstadion"
+  },
+  {
+    "venue_id": 658,
+    "city": "Cottbus",
+    "stadium": "Stadio der Freundschaft"
+  },
+  {
+    "venue_id": 723,
+    "city": "Hamburg",
+    "stadium": "Millerntorstadion"
+  },
+  {
+    "venue_id": 722,
+    "city": "Paderborn",
+    "stadium": "Benteler-Arena"
+  },
+  {
+    "venue_id": 721,
+    "city": "Frankfurt",
+    "stadium": "Stadion am Bornheimer Hang"
+  },
+  {
+    "venue_id": 701,
+    "city": "Frankfurt",
+    "stadium": "Volksbank-Stadion"
+  },
+  {
+    "venue_id": 628,
+    "city": "Regensburg",
+    "stadium": "Städtisches Jahnstadion"
+  },
+  {
+    "venue_id": 765,
+    "city": "",
+    "stadium": "Eintracht-Stadion"
+  },
+  {
+    "venue_id": 766,
+    "city": "",
+    "stadium": "Sparkassen-Erzgebirgestadion"
+  },
+  {
+    "venue_id": 767,
+    "city": "",
+    "stadium": "Fritz-Walter-Stadion"
+  },
+  {
+    "venue_id": 777,
+    "city": "Hamburg",
+    "stadium": "Millerntor Stadion"
+  },
+  {
+    "venue_id": 774,
+    "city": "Bochum",
+    "stadium": "Revirpower-Stadion"
+  },
+  {
+    "venue_id": 772,
+    "city": "Aue",
+    "stadium": "Sparkassen-Ergebirge-Stadion"
+  },
+  {
+    "venue_id": 786,
+    "city": "Köln",
+    "stadium": "Rheinenergie Stadion (Müngersdorfer Stadion)"
+  },
+  {
+    "venue_id": 1,
+    "city": "Regensburg",
+    "stadium": "Jahnstadion"
+  },
+  {
+    "venue_id": 787,
+    "city": "Frankfurt",
+    "stadium": "Volksbank Stadion"
+  },
+  {
+    "venue_id": 796,
+    "city": "Cottbus",
+    "stadium": "St. d. Freundschaft"
+  },
+  {
+    "venue_id": 795,
+    "city": "Aue",
+    "stadium": "Sparkassenstadion"
+  },
+  {
+    "venue_id": 730,
+    "city": "Kaiserslautern",
+    "stadium": "Betzenberg"
+  },
+  {
+    "venue_id": 799,
+    "city": "Aalen",
+    "stadium": "Scholz Arena"
+  },
+  {
+    "venue_id": 845,
+    "city": "Hannover",
+    "stadium": "HDI Arena"
+  },
+  {
+    "venue_id": 934,
+    "city": "Berlin",
+    "stadium": "Olympiastadion Berlin"
+  },
+  {
+    "venue_id": 815,
+    "city": "Berlin",
+    "stadium": "An der Alten Försterei"
+  },
+  {
+    "venue_id": 836,
+    "city": "Bielefeld",
+    "stadium": "SchücoArena"
+  },
+  {
+    "venue_id": 906,
+    "city": "Aue",
+    "stadium": "Erzgebirg-Stadion"
+  },
+  {
+    "venue_id": 905,
+    "city": "Karlsruhe",
+    "stadium": "Wildpark-Stadion"
+  },
+  {
+    "venue_id": 944,
+    "city": "Hannover",
+    "stadium": "HDI-Arena"
+  },
+  {
+    "venue_id": 982,
+    "city": "Gladbach",
+    "stadium": "Borussia Park"
+  },
+  {
+    "venue_id": 983,
+    "city": "Schalke",
+    "stadium": " Veltins Arena"
+  },
+  {
+    "venue_id": 984,
+    "city": "Schalke",
+    "stadium": "Veltins Arena"
+  },
+  {
+    "venue_id": 785,
+    "city": "Mainz",
+    "stadium": " Coface Arena"
+  },
+  {
+    "venue_id": 744,
+    "city": "Dortmund",
+    "stadium": ""
+  },
+  {
+    "venue_id": 985,
+    "city": "Gladbach\t\t",
+    "stadium": "Borussia Park"
+  },
+  {
+    "venue_id": 168,
+    "city": "Hamburg",
+    "stadium": "HSH-Nordbank-Arena"
+  },
+  {
+    "venue_id": 977,
+    "city": "Berlin\t\t\t",
+    "stadium": "Olympiastadion"
+  },
+  {
+    "venue_id": 974,
+    "city": "Dortmund\t",
+    "stadium": "Signal Iduna Park"
+  },
+  {
+    "venue_id": 978,
+    "city": "Köln\t\t\t",
+    "stadium": "Rhein Energie Stadion"
+  },
+  {
+    "venue_id": 573,
+    "city": "München",
+    "stadium": ""
+  },
+  {
+    "venue_id": 986,
+    "city": "Schalke",
+    "stadium": ""
+  },
+  {
+    "venue_id": 844,
+    "city": "Gladbach",
+    "stadium": ""
+  },
+  {
+    "venue_id": 719,
+    "city": "Hannover",
+    "stadium": ""
+  },
+  {
+    "venue_id": 810,
+    "city": "Paderborn",
+    "stadium": ""
+  },
+  {
+    "venue_id": 166,
+    "city": "Köln",
+    "stadium": ""
+  },
+  {
+    "venue_id": 430,
+    "city": "Hamburg",
+    "stadium": ""
+  },
+  {
+    "venue_id": 613,
+    "city": "Stuttgart",
+    "stadium": ""
+  },
+  {
+    "venue_id": 843,
+    "city": "Freiburg",
+    "stadium": ""
+  },
+  {
+    "venue_id": 489,
+    "city": "Leverkusen",
+    "stadium": ""
+  },
+  {
+    "venue_id": 979,
+    "city": "Augsburg",
+    "stadium": ""
+  },
+  {
+    "venue_id": 708,
+    "city": "Bremen",
+    "stadium": ""
+  },
+  {
+    "venue_id": 980,
+    "city": "Hoffenheim",
+    "stadium": ""
+  },
+  {
+    "venue_id": 487,
+    "city": "Wolfsburg",
+    "stadium": ""
+  },
+  {
+    "venue_id": 497,
+    "city": "Frankfurt",
+    "stadium": ""
+  },
+  {
+    "venue_id": 478,
+    "city": "Leipzig",
+    "stadium": "Red Bull Arena"
+  },
+  {
+    "venue_id": 773,
+    "city": "Bochum",
+    "stadium": "Revirpowerstadion"
+  },
+  {
+    "venue_id": 411,
+    "city": "Heidenheim",
+    "stadium": "Voith-Arena"
+  },
+  {
+    "venue_id": 441,
+    "city": "Darmstadt",
+    "stadium": "Stadion am Böllenfalltor"
+  },
+  {
+    "venue_id": 61,
+    "city": "Braunschweig",
+    "stadium": "Eintrachtstadion"
+  },
+  {
+    "venue_id": 677,
+    "city": "Leipzig",
+    "stadium": "Red-Bull-Arena"
+  },
+  {
+    "venue_id": 847,
+    "city": "Aue",
+    "stadium": "Erzgebirgstadion"
+  },
+  {
+    "venue_id": 616,
+    "city": "Kalsruhe",
+    "stadium": "Wildparkstadion"
+  },
+  {
+    "venue_id": 942,
+    "city": "Braunschweig",
+    "stadium": " Eintracht-Stadion"
+  },
+  {
+    "venue_id": 943,
+    "city": "Frankfurt am Main",
+    "stadium": "Frankfurter Volksbank Stadion"
+  },
+  {
+    "venue_id": 887,
+    "city": "Frankfurt am Main",
+    "stadium": "Commerzbank-Arena"
+  },
+  {
+    "venue_id": 1030,
+    "city": "Hamburg",
+    "stadium": "Volksparkstadion"
+  },
+  {
+    "venue_id": 406,
+    "city": "Duisburg",
+    "stadium": "Schauinsland-Reisen Arena"
+  },
+  {
+    "venue_id": 967,
+    "city": "Fürth",
+    "stadium": "Stadion am Laubenweg"
+  },
+  {
+    "venue_id": 1010,
+    "city": "Paderborn",
+    "stadium": "Benteler Arena"
+  },
+  {
+    "venue_id": 966,
+    "city": "Freiburg",
+    "stadium": "Schwarzwald-Stadion"
+  },
+  {
+    "venue_id": 788,
+    "city": "Köln",
+    "stadium": "Rheinenergie Stadion"
+  },
+  {
+    "venue_id": 1079,
+    "city": "Augsburg",
+    "stadium": "WWK-Arena"
+  },
+  {
+    "venue_id": 1080,
+    "city": "Darmstadt",
+    "stadium": "Jonathan-Heimes-Stadion am Böllenfalltor"
+  },
+  {
+    "venue_id": 1081,
+    "city": "Mainz",
+    "stadium": "Opel-Arena"
+  },
+  {
+    "venue_id": 1082,
+    "city": "Sinsheim",
+    "stadium": ""
+  },
+  {
+    "venue_id": 1084,
+    "city": "Darmstadt",
+    "stadium": "Jonathan-Heimes-Stadion am Böllenfalltor\t"
+  },
+  {
+    "venue_id": 1085,
+    "city": "Freiburg",
+    "stadium": "Schwarzwald-Stadion\t"
+  },
+  {
+    "venue_id": 1086,
+    "city": "Leibzig",
+    "stadium": "Red Bull Arena"
+  },
+  {
+    "venue_id": 1029,
+    "city": "Augsburg",
+    "stadium": "WWK Arena"
+  },
+  {
+    "venue_id": 1096,
+    "city": "Leverfkusen",
+    "stadium": "BayArena"
+  },
+  {
+    "venue_id": 1103,
+    "city": "Mainz",
+    "stadium": "Opel Arena"
+  },
+  {
+    "venue_id": 1092,
+    "city": "Fürth",
+    "stadium": "Sportpark Ronhof Thomas Sommer"
+  },
+  {
+    "venue_id": 1094,
+    "city": "Dresden",
+    "stadium": "DDV-Stadion"
+  },
+  {
+    "venue_id": 1093,
+    "city": "Bochum",
+    "stadium": "Vonovia Ruhrstadion"
+  },
+  {
+    "venue_id": 1095,
+    "city": "Stuttgart",
+    "stadium": "Neckarstadion"
+  },
+  {
+    "venue_id": 1106,
+    "city": "\"Hamburg",
+    "stadium": "Millerntor-Stadion"
+  },
+  {
+    "venue_id": 1107,
+    "city": "Fürth",
+    "stadium": "Sportpark Ronhof | Thomas Sommer"
+  },
+  {
+    "venue_id": 1104,
+    "city": "Sandhausen",
+    "stadium": "BWT-Stadion am Hardtwald"
+  },
+  {
+    "venue_id": 946,
+    "city": "Würzburg",
+    "stadium": "Flyeralarm Arena"
+  },
+  {
+    "venue_id": 948,
+    "city": "Darmstadt",
+    "stadium": "Merck-Stadion am Böllenfalltor"
+  },
+  {
+    "venue_id": 1111,
+    "city": "Nürnberg",
+    "stadium": "Max-Morlock-Stadion"
+  },
+  {
+    "venue_id": 19,
+    "city": "Kiel",
+    "stadium": "Holstein-Stadion "
+  },
+  {
+    "venue_id": 997,
+    "city": "Regensburg",
+    "stadium": "Continental Arena"
+  },
+  {
+    "venue_id": 1113,
+    "city": "Nürnberg",
+    "stadium": "Max Morlock Stadion"
+  },
+  {
+    "venue_id": 1151,
+    "city": "Hamburgt",
+    "stadium": "Millerntor-Stadion"
+  },
+  {
+    "venue_id": 970,
+    "city": "Freiburg",
+    "stadium": "Schwarzwaldstadion"
+  },
+  {
+    "venue_id": 1291,
+    "city": "Sinsheim",
+    "stadium": "PreZero Arena"
+  },
+  {
+    "venue_id": 1091,
+    "city": "",
+    "stadium": null
+  },
+  {
+    "venue_id": 1294,
+    "city": "Sinsheim",
+    "stadium": "PreZero-Arena"
+  },
+  {
+    "venue_id": 1295,
+    "city": "Düsseldorf",
+    "stadium": "Merkur Spielarena"
+  },
+  {
+    "venue_id": 1296,
+    "city": "sorry",
+    "stadium": null
+  },
+  {
+    "venue_id": 1279,
+    "city": null,
+    "stadium": "Schauinsland-Reisen-Arena"
+  },
+  {
+    "venue_id": 1315,
+    "city": "Düsseldorf",
+    "stadium": "Merkur Spiel-Arena"
+  },
+  {
+    "venue_id": 1316,
+    "city": "Geldenkirchen",
+    "stadium": "Veltins Arena"
+  },
+  {
+    "venue_id": 1217,
+    "city": "Mönchengladbach",
+    "stadium": null
+  },
+  {
+    "venue_id": 1202,
+    "city": "München",
+    "stadium": null
+  },
+  {
+    "venue_id": 1169,
+    "city": "Stuttgart",
+    "stadium": null
+  },
+  {
+    "venue_id": 1314,
+    "city": "Aue",
+    "stadium": "Sparkassen-Erzgebirgstadion"
+  },
+  {
+    "venue_id": 1172,
+    "city": "Osnabrück",
+    "stadium": "Bremer Brücke"
+  },
+  {
+    "venue_id": 442,
+    "city": "Frankfurt",
+    "stadium": "Commerzbank-Arema"
+  },
+  {
+    "venue_id": 80,
+    "city": "Berlin",
+    "stadium": "alter Försterei"
+  },
+  {
+    "venue_id": 1346,
+    "city": "Frankfurt",
+    "stadium": "Deutsche Bank Park"
+  },
+  {
+    "venue_id": 1345,
+    "city": "Berlin",
+    "stadium": "Zur alten Försterei"
+  },
+  {
+    "venue_id": 1362,
+    "city": "",
+    "stadium": null
+  },
+  {
+    "venue_id": 1098,
+    "city": "Volksparkstadion",
+    "stadium": "Hamburg"
+  },
+  {
+    "venue_id": 1344,
+    "city": "Aue-Bad Schlema",
+    "stadium": "Erzgebirgsstadion"
+  },
+  {
+    "venue_id": 1461,
+    "city": "",
+    "stadium": ""
+  },
+  {
+    "venue_id": 1474,
+    "city": "",
+    "stadium": ""
+  },
+  {
+    "venue_id": 1475,
+    "city": "",
+    "stadium": null
+  },
+  {
+    "venue_id": 900,
+    "city": "Rostock",
+    "stadium": "Ostseestadion"
+  },
+  {
+    "venue_id": 1482,
+    "city": "Paderborn",
+    "stadium": "Home Deluxe Arena"
+  },
+  {
+    "venue_id": 1483,
+    "city": "Fürth",
+    "stadium": "Sportpark Ronhof"
+  },
+  {
+    "venue_id": 467,
+    "city": "Magdeburg",
+    "stadium": "MDCC-Arena"
+  },
+  {
+    "venue_id": 1002,
+    "city": "Elversberg",
+    "stadium": "Ursapharm-Arena an der Kaiserlinde"
+  },
+  {
+    "venue_id": 1742,
+    "city": "Magdeburg",
+    "stadium": "Avnet Arena"
+  },
+  {
+    "venue_id": 1821,
+    "city": "Hannover",
+    "stadium": "Heinz-von-Heiden-Arena"
+  },
+  {
+    "venue_id": 57,
+    "city": "Münster",
+    "stadium": "Preußenstadion"
+  },
+  {
+    "venue_id": 2,
+    "city": "Dresden",
+    "stadium": "Rudolf-Harbig-Stadion"
+  },
+  {
+    "venue_id": 881,
+    "city": "Darmstadt",
+    "stadium": "Böllenfalltor"
+  }
+]

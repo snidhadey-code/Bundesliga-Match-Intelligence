@@ -1,0 +1,80 @@
+league_shortcut,team_name,avg_points,avg_goals,avg_conceded,win_rate
+bl2,Hertha BSC,0.8,0.8,2.0,0.2
+bl2,Rot-Weiss Oberhausen,0.8,1.4,3.0,0.2
+bl2,FSV Frankfurt,0.6,0.6,1.8,0.2
+bl2,DSC Arminia Bielefeld,1.6,2.2,1.4,0.4
+bl2,Alemannia Aachen,1.8,1.0,1.2,0.6
+bl2,1. FC Union Berlin,1.6,1.8,1.0,0.4
+bl1,FC Bayern München,2.6,3.4,1.8,0.8
+bl1,VfL Wolfsburg,1.6,1.2,0.8,0.4
+bl2,FC Ingolstadt 04,0.4,0.8,2.0,0.0
+bl2,FC Augsburg,1.4,1.2,1.2,0.4
+bl2,SC Paderborn 07,1.0,1.6,2.2,0.2
+bl2,Erzgebirge Aue,1.4,1.0,2.2,0.4
+bl1,1. FC Köln,0.4,1.2,2.6,0.0
+bl1,1. FC Kaiserslautern,0.6,1.2,2.6,0.2
+bl1,TSG Hoffenheim,2.0,1.6,1.8,0.6
+bl1,SV Werder Bremen,0.8,1.0,1.6,0.2
+bl1,SC Freiburg,1.4,1.8,2.0,0.4
+bl1,FC St. Pauli,0.2,0.8,2.0,0.0
+bl1,Hannover 96,1.4,1.2,1.0,0.4
+bl1,Eintracht Frankfurt,0.4,1.4,2.2,0.0
+bl1,Borussia Mönchengladbach,1.6,1.4,0.8,0.4
+bl1,1. FC Nürnberg,0.2,0.4,2.8,0.0
+bl1,Hamburger SV,1.4,1.6,1.8,0.4
+bl1,FC Schalke 04,1.4,1.8,3.0,0.4
+bl2,SpVgg Greuther Fürth,1.4,1.8,1.4,0.4
+bl2,Karlsruher SC,0.8,1.2,2.2,0.2
+bl2,VfL Osnabrück,0.8,0.8,2.4,0.2
+bl2,MSV Duisburg,1.0,1.8,2.2,0.2
+bl2,Energie Cottbus,0.2,0.6,2.8,0.0
+bl2,Fortuna Düsseldorf,1.2,1.2,1.6,0.4
+bl1,1. FSV Mainz 05,1.4,1.8,1.8,0.4
+bl1,VfB Stuttgart,1.2,2.2,2.2,0.2
+bl1,Borussia Dortmund,1.8,2.0,1.0,0.6
+bl1,Bayer 04 Leverkusen,1.4,1.8,1.6,0.4
+bl2,VfL Bochum,1.6,1.2,1.2,0.4
+bl2,TSV 1860 München,0.6,0.8,1.4,0.2
+bl2,Dynamo Dresden,1.8,1.4,1.2,0.6
+bl2,Eintracht Frankfurt,1.4,1.6,0.8,0.4
+bl2,FC St. Pauli,2.4,1.6,0.8,0.8
+bl2,Hansa Rostock,0.0,0.6,1.8,0.0
+bl2,Eintracht Braunschweig,1.4,1.0,1.0,0.4
+bl1,FC Augsburg,2.0,1.8,1.6,0.6
+bl1,TSG 1899 Hoffenheim,1.4,1.6,1.4,0.4
+bl1,Hertha BSC,1.4,1.4,2.0,0.4
+bl2,FC Erzgebirge Aue,0.8,1.0,2.0,0.2
+bl2,Jahn Regensburg,0.6,1.0,2.0,0.0
+bl2,SV Sandhausen,0.6,0.8,1.4,0.2
+bl2,VfR Aalen,0.8,1.6,2.2,0.2
+bl2,1. FC Köln,2.0,2.0,0.8,0.6
+bl2,1. FC Kaiserslautern,1.2,0.6,1.2,0.4
+bl1,SpVgg Greuther Fürth,0.4,0.8,2.0,0.0
+bl1,Fortuna Düsseldorf,0.6,1.0,1.8,0.0
+bl1,Eintracht Braunschweig,0.0,0.2,2.0,0.0
+bl2,RB Leipzig,1.0,0.8,0.8,0.2
+bl2,1. FC Heidenheim 1846,2.0,1.6,1.0,0.6
+bl2,SV Darmstadt 98,0.4,1.4,2.2,0.0
+bl2,1. FC Nürnberg,1.8,1.8,1.0,0.4
+bl1,SC Paderborn 07,0.2,1.0,2.6,0.0
+bl2,SC Freiburg,2.0,2.0,1.0,0.6
+bl1,FC Ingolstadt 04,0.8,1.0,1.4,0.0
+bl1,SV Darmstadt 98,0.6,0.4,2.8,0.2
+bl2,Hannover 96,1.4,2.2,1.8,0.2
+bl2,Würzburger Kickers,1.0,1.4,2.0,0.2
+bl2,VfB Stuttgart,1.4,2.6,1.2,0.4
+bl1,RB Leipzig,1.8,2.0,2.2,0.6
+bl2,Holstein Kiel,1.8,1.6,1.0,0.6
+bl2,Hamburger SV,1.4,3.0,1.6,0.4
+bl2,1. FC Magdeburg,1.8,1.2,0.6,0.6
+bl2,SV Wehen Wiesbaden,0.2,1.0,2.0,0.0
+bl1,1. FC Union Berlin,1.4,2.2,1.6,0.4
+bl1,DSC Arminia Bielefeld,0.4,0.8,2.0,0.0
+bl2,FC Schalke 04,2.4,1.8,1.2,0.8
+bl2,SV Werder Bremen,2.0,2.4,1.0,0.6
+bl1,VfL Bochum,1.0,0.8,1.2,0.2
+bl2,SV 07 Elversberg,2.0,3.0,1.4,0.6
+bl1,1. FC Heidenheim 1846,1.4,1.8,1.6,0.4
+bl2,Preußen Münster,0.4,1.4,2.8,0.0
+bl2,SSV Ulm 1846,0.8,1.4,2.6,0.2
+bl1,Holstein Kiel,1.4,1.8,2.0,0.4

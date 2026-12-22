@@ -1,0 +1,14 @@
+requests
+pandas
+numpy==2.5.2
+scipy==1.18.1
+SQLAlchemy
+psycopg2-binary
+python-dotenv
+pandera
+prefect
+streamlit
+plotly
+pytest
+scikit-learn==1.9.1
+joblib==1.6.0

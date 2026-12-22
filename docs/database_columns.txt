@@ -1,0 +1,56 @@
+ table_name  |    column_name    |        data_type         
+-------------+-------------------+--------------------------
+ dim_league  | league_shortcut   | character varying
+ dim_league  | league_name       | character varying
+ dim_league  | tier              | smallint
+ dim_team    | team_id           | integer
+ dim_team    | team_name         | character varying
+ dim_team    | short_name        | character varying
+ dim_team    | icon_url          | character varying
+ dim_venue   | venue_id          | integer
+ dim_venue   | city              | character varying
+ dim_venue   | stadium           | character varying
+ dq_results  | check_id          | bigint
+ dq_results  | run_id            | bigint
+ dq_results  | rule_name         | character varying
+ dq_results  | table_name        | character varying
+ dq_results  | severity          | character varying
+ dq_results  | passed            | boolean
+ dq_results  | failed_rows       | integer
+ dq_results  | checked_at        | timestamp with time zone
+ etl_run_log | run_id            | bigint
+ etl_run_log | pipeline_step     | character varying
+ etl_run_log | started_at        | timestamp with time zone
+ etl_run_log | finished_at       | timestamp with time zone
+ etl_run_log | status            | character varying
+ etl_run_log | rows_extracted    | integer
+ etl_run_log | rows_loaded       | integer
+ etl_run_log | watermark         | text
+ etl_run_log | error_message     | text
+ fact_goal   | goal_id           | integer
+ fact_goal   | match_id          | integer
+ fact_goal   | minute            | smallint
+ fact_goal   | scorer_id         | integer
+ fact_goal   | scorer_name       | character varying
+ fact_goal   | score_home_after  | smallint
+ fact_goal   | score_away_after  | smallint
+ fact_goal   | is_penalty        | boolean
+ fact_goal   | is_own_goal       | boolean
+ fact_goal   | is_overtime       | boolean
+ fact_match  | match_id          | integer
+ fact_match  | league_shortcut   | character varying
+ fact_match  | season_start_year | smallint
+ fact_match  | matchday          | smallint
+ fact_match  | kickoff_utc       | timestamp with time zone
+ fact_match  | home_team_id      | integer
+ fact_match  | away_team_id      | integer
+ fact_match  | home_goals_ht     | smallint
+ fact_match  | away_goals_ht     | smallint
+ fact_match  | home_goals_ft     | smallint
+ fact_match  | away_goals_ft     | smallint
+ fact_match  | is_finished       | boolean
+ fact_match  | attendance        | integer
+ fact_match  | venue_id          | integer
+ fact_match  | last_update_utc   | timestamp with time zone
+(52 rows)
+

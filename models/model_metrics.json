@@ -1,0 +1,64 @@
+{
+    "model": "Random Forest Classifier",
+    "total_matches": 9792,
+    "training_matches": 7833,
+    "testing_matches": 1959,
+    "accuracy": 0.4619703930576825,
+    "baseline_accuracy": 0.43440530883103623,
+    "log_loss": 1.0534086393840305,
+    "classes": [
+        "Away Win",
+        "Draw",
+        "Home Win"
+    ],
+    "confusion_matrix": [
+        [
+            148,
+            0,
+            466
+        ],
+        [
+            90,
+            1,
+            403
+        ],
+        [
+            95,
+            0,
+            756
+        ]
+    ],
+    "classification_report": {
+        "Away Win": {
+            "precision": 0.4444444444444444,
+            "recall": 0.24104234527687296,
+            "f1-score": 0.3125659978880676,
+            "support": 614.0
+        },
+        "Draw": {
+            "precision": 1.0,
+            "recall": 0.0020242914979757085,
+            "f1-score": 0.00404040404040404,
+            "support": 494.0
+        },
+        "Home Win": {
+            "precision": 0.4652307692307692,
+            "recall": 0.8883666274970623,
+            "f1-score": 0.6106623586429726,
+            "support": 851.0
+        },
+        "accuracy": 0.4619703930576825,
+        "macro avg": {
+            "precision": 0.6365584045584045,
+            "recall": 0.3771444214239703,
+            "f1-score": 0.3090895868571481,
+            "support": 1959.0
+        },
+        "weighted avg": {
+            "precision": 0.593568286628011,
+            "recall": 0.4619703930576825,
+            "f1-score": 0.36425990275875586,
+            "support": 1959.0
+        }
+    }
+}

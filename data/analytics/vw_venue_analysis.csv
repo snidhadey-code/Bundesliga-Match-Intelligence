@@ -1,0 +1,768 @@
+league_shortcut,season_start_year,venue_id,stadium,city,matches_hosted,total_goals,avg_goals,attendance_records,total_reported_attendance,avg_attendance
+bl2,2014,430,"",Hamburg,1,3,3.00,0,,
+bl2,2014,665,Alianz-Arena,München,1,2,2.00,0,,
+bl2,2013,53,ESPRIT Arena,Düsseldorf,2,4,2.00,2,68550,34275.00
+bl1,2018,28,BayArena,Leverkusen,6,22,3.67,0,,
+bl1,2012,28,BayArena,Leverkusen,13,39,3.00,13,369317,28409.00
+bl2,2019,1314,Sparkassen-Erzgebirgstadion,Aue,1,0,0.00,1,9000,9000.00
+bl1,2012,53,ESPRIT Arena,Düsseldorf,6,19,3.17,6,296227,49371.17
+bl2,2010,356,Frankfurter Volksbank-Stadion,Frankfurt,3,9,3.00,3,8123,2707.67
+bl2,2015,73,Millerntor-Stadion,Hamburg,2,5,2.50,0,,
+bl1,2011,22,Olympiastadion,Berlin,8,22,2.75,7,396449,56635.57
+bl2,2012,423,Glücksgas-Stadion,Dresden,5,10,2.00,5,116402,23280.40
+bl1,2018,53,ESPRIT Arena,Düsseldorf,6,17,2.83,0,,
+bl1,2016,1080,Jonathan-Heimes-Stadion am Böllenfalltor,Darmstadt,12,30,2.50,12,202500,16875.00
+bl1,2012,800,Grundig Stadion,Nürnberg,4,11,2.75,4,171820,42955.00
+bl1,2019,1091,,"",1,3,3.00,0,,
+bl1,2018,970,Schwarzwaldstadion,Freiburg,1,4,4.00,0,,
+bl2,2012,795,Sparkassenstadion,Aue,4,4,1.00,4,32100,8025.00
+bl1,2012,798,Trolli Arena,Fürth,4,20,5.00,4,68105,17026.25
+bl2,2013,354,Audi-Sportpark,Ingolstadt,6,12,2.00,6,44480,7413.33
+bl1,2010,362,Imtech-Arena,Hamburg,3,11,3.67,3,169000,56333.33
+bl1,2020,1345,Zur alten Försterei,Berlin,2,5,2.50,1,0,0.00
+bl1,2020,652,Volkswagenarena,Wolfsburg,1,3,3.00,0,,
+bl1,2014,435,Volkswagen-Arena,Wolfsburg,1,2,2.00,1,30000,30000.00
+bl2,2016,815,An der Alten Försterei,Berlin,1,1,1.00,1,20877,20877.00
+bl1,2012,664,MAGE SOLAR Stadion,Stadt,1,2,2.00,1,24000,24000.00
+bl2,2025,437,Fritz-Walter-Stadion,Kaiserslautern,9,32,3.56,0,,
+bl1,2019,36,Weserstadion,Bremen,4,12,3.00,4,161920,40480.00
+bl1,2013,494,SGL Arena,Augsburg,16,46,2.88,16,467858,29241.13
+bl1,2014,516,MAGE SOLAR Stadion,Freiburg,4,5,1.25,0,,
+bl2,2022,1111,Max-Morlock-Stadion,Nürnberg,1,1,1.00,0,,
+bl1,2010,32,Borussia Park,Mönchengladbach,5,13,2.60,5,224401,44880.20
+bl2,2017,997,Continental Arena,Regensburg,17,58,3.41,17,188147,11067.47
+bl1,2011,491,Alianz Arena,München,2,4,2.00,0,,
+bl1,2020,1091,,"",2,5,2.50,0,,
+bl2,2017,437,Fritz-Walter-Stadion,Kaiserslautern,17,38,2.24,17,382563,22503.71
+bl1,2019,478,Red Bull Arena,Leipzig,4,15,3.75,4,166162,41540.50
+bl1,2020,442,Commerzbank-Arema,Frankfurt,1,2,2.00,0,,
+bl1,2016,1079,WWK-Arena,Augsburg,10,23,2.30,10,272732,27273.20
+bl2,2014,366,Trolli-Arena,Fürth,1,2,2.00,0,,
+bl1,2014,168,HSH-Nordbank-Arena,Hamburg,1,3,3.00,0,,
+bl1,2013,36,Weserstadion,Bremen,16,46,2.88,16,652733,40795.81
+bl1,2012,709, Mercedes-Benz Arena,Stuttgart,1,3,3.00,1,40000,40000.00
+bl1,2016,52,"","",11,30,2.73,11,412113,37464.82
+bl2,2012,597,Audi Sportpark,Ingolstadt,1,4,4.00,1,6517,6517.00
+bl1,2015,36,Weserstadion,Bremen,1,3,3.00,1,42100,42100.00
+bl1,2018,32,Borussia Park,Mönchengladbach,5,15,3.00,0,,
+bl2,2016,598,Sparkassen-Erzgebirgsstadion,Aue,2,3,1.50,2,16500,8250.00
+bl2,2020,1111,Max-Morlock-Stadion,Nürnberg,1,1,1.00,1,10000,10000.00
+bl1,2020,22,Olympiastadion,Berlin,3,8,2.67,1,4000,4000.00
+bl1,2016,1082,"",Sinsheim,1,3,3.00,0,,
+bl2,2025,948,Merck-Stadion am Böllenfalltor,Darmstadt,5,19,3.80,0,,
+bl1,2014,744,"",Dortmund,12,32,2.67,0,,
+bl1,2012,511,WIRSOL Rhein-Neckar-Arena,Sinsheim,8,21,2.63,8,218025,27253.13
+bl2,2013,437,Fritz-Walter-Stadion,Kaiserslautern,17,50,2.94,17,508985,29940.29
+bl2,2025,467,MDCC-Arena,Magdeburg,2,6,3.00,0,,
+bl1,2011,362,Imtech-Arena,Hamburg,3,7,2.33,2,105797,52898.50
+bl1,2012,652,Volkswagenarena,Wolfsburg,1,2,2.00,0,,
+bl2,2017,19,Holstein-Stadion ,Kiel,17,55,3.24,17,178911,10524.18
+bl1,2014,986,"",Schalke,12,28,2.33,0,,
+bl1,2014,31,Rhein Energie Stadion ,Köln,1,0,0.00,0,,
+bl1,2012,35,Signal Iduna Park,Dortmund,5,18,3.60,5,403035,80607.00
+bl1,2016,178,Allianz-Arena,München,4,18,4.50,4,300000,75000.00
+bl1,2012,676,Westfalenstadion,"",1,4,4.00,1,80645,80645.00
+bl2,2023,1002,Ursapharm-Arena an der Kaiserlinde,Elversberg,1,3,3.00,1,8371,8371.00
+bl1,2010,34,Allianz Arena,München,6,21,3.50,6,414901,69150.17
+bl1,2017,1079,WWK-Arena,Augsburg,3,9,3.00,3,85436,28478.67
+bl1,2022,22,Olympiastadion,Berlin,2,3,1.50,2,92368,46184.00
+bl2,2013,170,Schüco-Arena,Bielefeld,3,8,2.67,3,36592,12197.33
+bl1,2022,1475,,"",1,2,2.00,0,,
+bl1,2016,184,Signal-Iduna-Park,Dortmund,11,28,2.55,11,868205,78927.73
+bl2,2018,354,Audi-Sportpark,Ingolstadt,1,5,5.00,0,,
+bl2,2015,52,"","",27,84,3.11,0,,
+bl1,2015,354,Audi-Sportpark,Ingolstadt,1,1,1.00,1,13500,13500.00
+bl2,2014,167,Esprit-Arena,Düsseldorf,4,15,3.75,1,41667,41667.00
+bl1,2014,184,Signal-Iduna-Park,Dortmund,1,1,1.00,1,80667,80667.00
+bl1,2012,185,Rhein-Neckar-Arena,Sinsheim,2,6,3.00,2,50100,25050.00
+bl1,2014,22,Olympiastadion,Berlin,5,14,2.80,0,,
+bl1,2013,426,Mercedes-Benz-Arena,Stuttgart,2,8,4.00,2,97190,48595.00
+bl1,2012,167,Esprit-Arena,Düsseldorf,7,19,2.71,7,304431,43490.14
+bl1,2012,428,SGL-Arena,Augsburg,2,5,2.50,2,58045,29022.50
+bl2,2015,478,Red Bull Arena,Leipzig,3,11,3.67,0,,
+bl1,2016,444,Borussia-Park,Mönchengladbach,10,22,2.20,10,501831,50183.10
+bl1,2011,28,BayArena,Leverkusen,11,35,3.18,7,199139,28448.43
+bl1,2019,22,Olympiastadion,Berlin,5,13,2.60,5,253994,50798.80
+bl2,2013,182,Stadion an der Alten Försterei,Berlin,5,11,2.20,5,98183,19636.60
+bl1,2019,33,Veltins Arena,Gelsenkirchen,3,8,2.67,3,185698,61899.33
+bl2,2016,719,"",Hannover,1,1,1.00,0,,
+bl2,2010,82,Alte Försterei,Berlin,3,7,2.33,3,22379,7459.67
+bl2,2025,350,Eintracht-Stadion,Braunschweig,8,23,2.88,0,,
+bl2,2025,2,Rudolf-Harbig-Stadion,Dresden,7,20,2.86,0,,
+bl1,2012,178,Allianz-Arena,München,4,15,3.75,4,284000,71000.00
+bl1,2012,444,Borussia-Park,Mönchengladbach,8,22,2.75,8,393011,49126.38
+bl1,2014,573,"",München,11,31,2.82,0,,
+bl2,2020,845,HDI Arena,Hannover,1,5,5.00,1,10000,10000.00
+bl2,2017,836,SchücoArena,Bielefeld,17,45,2.65,17,306033,18001.94
+bl2,2023,437,Fritz-Walter-Stadion,Kaiserslautern,1,4,4.00,0,,
+bl2,2015,629,Frankfurter Volksbank Stadion,Frankfurt,1,1,1.00,0,,
+bl2,2022,350,Eintracht-Stadion,Braunschweig,2,6,3.00,1,18747,18747.00
+bl1,2016,34,Allianz Arena,München,8,31,3.88,8,600000,75000.00
+bl1,2018,428,SGL-Arena,Augsburg,4,14,3.50,0,,
+bl2,2014,906,Erzgebirg-Stadion,Aue,1,1,1.00,0,,
+bl1,2016,478,Red Bull Arena,Leipzig,11,29,2.64,11,451334,41030.36
+bl2,2012,789,Müngersdorfer Stadion,Köln,10,23,2.30,10,422000,42200.00
+bl2,2015,437,Fritz-Walter-Stadion,Kaiserslautern,2,2,1.00,1,33036,33036.00
+bl2,2010,78,Playmobilstadion,Fürth,1,5,5.00,1,7450,7450.00
+bl1,2013,362,Imtech-Arena,Hamburg,1,4,4.00,1,52091,52091.00
+bl2,2025,33,Veltins Arena,Gelsenkirchen,5,12,2.40,0,,
+bl1,2020,1081,Opel-Arena,Mainz,1,1,1.00,0,,
+bl1,2019,34,Allianz Arena,München,4,12,3.00,4,300000,75000.00
+bl2,2011,366,Trolli-Arena,Fürth,2,8,4.00,2,22470,11235.00
+bl1,2015,188,Rhein-Neckar-Arena,Hoffenheim,1,3,3.00,1,30150,30150.00
+bl1,2011,445,Stadion im Borussia-Park,Mönchengladbach,2,6,3.00,2,94341,47170.50
+bl1,2011,20,Volkswagen Arena ,Wolfsburg,6,19,3.17,4,100000,25000.00
+bl1,2015,404,Imtech Arena,Hamburg ,1,5,5.00,1,54618,54618.00
+bl2,2014,350,Eintracht-Stadion,Braunschweig,2,5,2.50,0,,
+bl1,2012,184,Signal-Iduna-Park,Dortmund,2,8,4.00,2,161145,80572.50
+bl2,2017,1111,Max-Morlock-Stadion,Nürnberg,16,51,3.19,16,489678,30604.88
+bl1,2015,511,WIRSOL Rhein-Neckar-Arena,Sinsheim,1,2,2.00,1,24140,24140.00
+bl2,2014,800,Grundig Stadion,Nürnberg,15,35,2.33,2,31263,15631.50
+bl1,2019,1103,Opel Arena,Mainz,4,8,2.00,4,108270,27067.50
+bl2,2010,178,Allianz-Arena,München,2,6,3.00,2,51300,25650.00
+bl1,2020,153,"",Mainz,1,2,2.00,0,,
+bl2,2017,182,Stadion an der Alten Försterei,Berlin,1,3,3.00,1,20170,20170.00
+bl1,2012,493,Mercedes-Benz Arena,Stuttgart,3,10,3.33,3,142000,47333.33
+bl2,2018,1279,Schauinsland-Reisen-Arena,,1,2,2.00,0,,
+bl1,2016,427,Rhein-Energie-Stadion,Köln,6,16,2.67,6,295700,49283.33
+bl1,2011,516,MAGE SOLAR Stadion,Freiburg,3,5,1.67,1,24000,24000.00
+bl1,2012,655,Easy-Credit-Stadion,"",1,0,0.00,1,40171,40171.00
+bl2,2011,165,Energieteam-Arena,Paderborn,2,2,1.00,2,17798,8899.00
+bl1,2018,1294,PreZero-Arena,Sinsheim,1,5,5.00,1,28350,28350.00
+bl2,2014,773,Revirpowerstadion,Bochum,3,6,2.00,2,39268,19634.00
+bl1,2011,517,Wirsol Rhein-Neckar-Arena,"",1,1,1.00,1,28150,28150.00
+bl1,2013,445,Stadion im Borussia-Park,Mönchengladbach,17,55,3.24,17,888052,52238.35
+bl2,2013,73,Millerntor-Stadion,Hamburg,14,36,2.57,14,397346,28381.86
+bl2,2022,845,HDI Arena,Hannover,1,2,2.00,0,,
+bl1,2018,35,Signal Iduna Park,Dortmund,4,20,5.00,0,,
+bl2,2023,900,Ostseestadion,Rostock,17,47,2.76,6,129755,21625.83
+bl1,2010,20,Volkswagen Arena ,Wolfsburg,4,17,4.25,4,75166,18791.50
+bl2,2015,491,Alianz Arena,München,1,2,2.00,0,,
+bl1,2020,52,"","",2,6,3.00,1,10000,10000.00
+bl1,2018,183,Commerzbank-Arena,Frankfurt,1,3,3.00,1,51500,51500.00
+bl1,2022,409,rewirpowerSTADION,Bochum,2,6,3.00,2,50400,25200.00
+bl2,2025,1107,Sportpark Ronhof | Thomas Sommer,Fürth,6,19,3.17,0,,
+bl2,2016,167,Esprit-Arena,Düsseldorf,4,9,2.25,4,93780,23445.00
+bl2,2016,170,Schüco-Arena,Bielefeld,1,3,3.00,1,16247,16247.00
+bl1,2018,1091,,"",2,11,5.50,0,,
+bl2,2012,84,Stadion der Freundschaft,Cottbus,8,21,2.63,8,78952,9869.00
+bl2,2022,53,ESPRIT Arena,Düsseldorf,1,2,2.00,0,,
+bl2,2025,1315,Merkur Spiel-Arena,Düsseldorf,7,16,2.29,0,,
+bl1,2020,20,Volkswagen Arena ,Wolfsburg,4,16,4.00,1,4500,4500.00
+bl2,2012,721,Stadion am Bornheimer Hang,Frankfurt,1,4,4.00,1,2600,2600.00
+bl1,2011,426,Mercedes-Benz-Arena,Stuttgart,4,12,3.00,4,221000,55250.00
+bl2,2012,786,Rheinenergie Stadion (Müngersdorfer Stadion),Köln,1,2,2.00,1,42000,42000.00
+bl2,2011,359,Eintracht-Stadion an der Hamburger Strasse,Braunschweig,1,2,2.00,1,23000,23000.00
+bl1,2014,34,Allianz Arena,München,5,19,3.80,0,,
+bl1,2017,944,HDI-Arena,Hannover,17,53,3.12,17,720000,42352.94
+bl2,2012,509,RheinEnergieStadion ,Köln,1,1,1.00,1,38500,38500.00
+bl2,2012,350,Eintracht-Stadion,Braunschweig,8,21,2.63,8,167775,20971.88
+bl1,2012,673,Stadion Nürnberg,"",1,2,2.00,1,50000,50000.00
+bl1,2011,403,Veltins-Arena,Gelsenkirchen,7,27,3.86,4,244891,61222.75
+bl2,2013,799,Scholz Arena,Aalen,15,35,2.33,15,115540,7702.67
+bl1,2015,983, Veltins Arena,Schalke,1,2,2.00,1,60000,60000.00
+bl1,2022,478,Red Bull Arena,Leipzig,2,6,3.00,2,92284,46142.00
+bl2,2022,1030,Volksparkstadion,Hamburg,1,0,0.00,0,,
+bl2,2017,73,Millerntor-Stadion,Hamburg,16,38,2.38,16,467784,29236.50
+bl1,2013,434,Wirsol Rhein-Neckar-Arena,Hoffenheim,1,0,0.00,1,30150,30150.00
+bl2,2012,34,Allianz Arena,München,7,17,2.43,7,132000,18857.14
+bl2,2017,411,Voith-Arena,Heidenheim,17,59,3.47,17,195250,11485.29
+bl2,2013,905,Wildpark-Stadion,Karlsruhe,1,6,6.00,1,12091,12091.00
+bl2,2020,1172,Bremer Brücke,Osnabrück,1,3,3.00,1,1000,1000.00
+bl1,2012,710,Stadion Nürnberg,Nürnberg,4,15,3.75,4,146892,36723.00
+bl2,2017,412,Schauinsland-Reisen-Arena,Duisburg,17,55,3.24,17,282762,16633.06
+bl2,2020,944,HDI-Arena,Hannover,1,3,3.00,1,8500,8500.00
+bl1,2018,34,Allianz Arena,München,6,18,3.00,0,,
+bl1,2020,32,Borussia Park,Mönchengladbach,2,7,3.50,0,,
+bl2,2014,777,Millerntor Stadion,Hamburg,1,3,3.00,0,,
+bl1,2012,517,Wirsol Rhein-Neckar-Arena,"",2,7,3.50,2,52300,26150.00
+bl1,2016,1029,WWK Arena,Augsburg,4,14,3.50,4,113209,28302.25
+bl2,2017,1107,Sportpark Ronhof | Thomas Sommer,Fürth,17,44,2.59,17,160220,9424.71
+bl2,2015,774,Revirpower-Stadion,Bochum,2,8,4.00,0,,
+bl2,2014,52,"","",3,11,3.67,0,,
+bl2,2012,182,Stadion an der Alten Försterei,Berlin,4,8,2.00,4,65111,16277.75
+bl2,2014,83,Fritz Walter Stadion,Kaiserslautern,1,1,1.00,0,,
+bl2,2016,25,rewirpower Stadion,Bochum,1,3,3.00,0,,
+bl1,2015,513,"",Berlin,1,2,2.00,0,,
+bl2,2011,409,rewirpowerSTADION,Bochum,1,1,1.00,1,12313,12313.00
+bl1,2012,434,Wirsol Rhein-Neckar-Arena,Hoffenheim,1,4,4.00,1,23575,23575.00
+bl1,2014,153,"",Mainz,12,38,3.17,0,,
+bl1,2013,845,HDI Arena,Hannover,17,52,3.06,17,776200,45658.82
+bl2,2014,437,Fritz-Walter-Stadion,Kaiserslautern,2,4,2.00,0,,
+bl2,2012,190,Rewirpower-Stadion,Bochum,2,5,2.50,2,21551,10775.50
+bl2,2011,182,Stadion an der Alten Försterei,Berlin,1,3,3.00,1,15000,15000.00
+bl2,2010,167,Esprit-Arena,Düsseldorf,1,3,3.00,1,0,0.00
+bl2,2022,800,Grundig Stadion,Nürnberg,1,2,2.00,0,,
+bl1,2015,709, Mercedes-Benz Arena,Stuttgart,1,4,4.00,1,59500,59500.00
+bl2,2016,1104,BWT-Stadion am Hardtwald,Sandhausen,1,4,4.00,1,5000,5000.00
+bl2,2010,180,MSV-Arena,Duisburg,8,23,2.88,8,120089,15011.13
+bl1,2015,429,Coface-Arena,Mainz,1,1,1.00,1,34000,34000.00
+bl2,2017,597,Audi Sportpark,Ingolstadt,15,40,2.67,15,150763,10050.87
+bl2,2010,84,Stadion der Freundschaft,Cottbus,4,9,2.25,4,44840,11210.00
+bl2,2015,498,Frankfurter Voksbankstadion,Frankfurt,2,7,3.50,0,,
+bl2,2025,57,Preußenstadion,Münster,7,16,2.29,0,,
+bl2,2014,356,Frankfurter Volksbank-Stadion,Frankfurt,1,5,5.00,0,,
+bl2,2011,515,Trolli ARENA,"",1,3,3.00,0,,
+bl2,2019,1030,Volksparkstadion,Hamburg,1,8,8.00,1,57000,57000.00
+bl1,2020,1079,WWK-Arena,Augsburg,1,4,4.00,0,,
+bl1,2011,435,Volkswagen-Arena,Wolfsburg,2,2,1.00,1,26779,26779.00
+bl1,2012,659,Veltins-Arena,"",2,4,2.00,2,122673,61336.50
+bl2,2022,1482,Home Deluxe Arena,Paderborn,2,6,3.00,1,14701,14701.00
+bl1,2020,1346,Deutsche Bank Park,Frankfurt,2,6,3.00,0,,
+bl2,2012,724,Jahn-Stadion,Regensburg,3,4,1.33,3,26818,8939.33
+bl1,2015,403,Veltins-Arena,Gelsenkirchen,1,3,3.00,0,,
+bl1,2016,1103,Opel Arena,Mainz,3,9,3.00,3,86500,28833.33
+bl2,2015,722,Benteler-Arena,Paderborn,2,3,1.50,0,,
+bl1,2011,29,AWD Arena,Hannover,1,2,2.00,1,41200,41200.00
+bl1,2011,433,Badenova-Stadion,Freiburg,3,7,2.33,2,46300,23150.00
+bl2,2012,598,Sparkassen-Erzgebirgsstadion,Aue,6,17,2.83,5,42750,8550.00
+bl2,2015,34,Allianz Arena,München,2,5,2.50,0,,
+bl1,2022,28,BayArena,Leverkusen,2,7,3.50,2,60420,30210.00
+bl1,2013,934,Olympiastadion Berlin,Berlin,1,2,2.00,1,51953,51953.00
+bl2,2011,190,Rewirpower-Stadion,Bochum,2,5,2.50,2,42913,21456.50
+bl2,2013,74,Wildparkstadion,Karlsruhe,16,44,2.75,16,262464,16404.00
+bl1,2019,20,Volkswagen Arena ,Wolfsburg,4,11,2.75,3,72990,24330.00
+bl2,2016,1092,Sportpark Ronhof Thomas Sommer,Fürth,1,5,5.00,1,8465,8465.00
+bl1,2020,31,Rhein Energie Stadion ,Köln,2,9,4.50,0,,
+bl1,2015,52,"","",88,281,3.19,0,,
+bl1,2010,52,"","",8,22,2.75,8,188266,23533.25
+bl2,2016,405,Ruhrstadion,Bochum,1,0,0.00,1,12932,12932.00
+bl2,2015,406,Schauinsland-Reisen Arena,Duisburg,4,9,2.25,1,23686,23686.00
+bl2,2017,53,ESPRIT Arena,Düsseldorf,17,50,2.94,17,490238,28837.53
+bl1,2012,672,Signal-Iduna-Park,"",1,2,2.00,1,80000,80000.00
+bl1,2020,815,An der Alten Försterei,Berlin,1,3,3.00,1,2000,2000.00
+bl1,2019,1315,Merkur Spiel-Arena,Düsseldorf,4,11,2.75,4,187508,46877.00
+bl1,2014,404,Imtech Arena,Hamburg ,3,5,1.67,0,,
+bl2,2020,1344,Erzgebirgsstadion,Aue-Bad Schlema,1,2,2.00,1,1000,1000.00
+bl2,2013,597,Audi Sportpark,Ingolstadt,11,27,2.45,11,70873,6443.00
+bl1,2014,708,"",Bremen,11,38,3.45,0,,
+bl1,2022,20,Volkswagen Arena ,Wolfsburg,2,6,3.00,2,45661,22830.50
+bl2,2011,53,ESPRIT Arena,Düsseldorf,1,2,2.00,1,33150,33150.00
+bl1,2014,982,Borussia Park,Gladbach,4,9,2.25,0,,
+bl1,2020,35,Signal Iduna Park,Dortmund,2,10,5.00,0,,
+bl2,2012,777,Millerntor Stadion,Hamburg,1,1,1.00,0,,
+bl1,2012,649,Stadion im Borussia-Park,Stadt,2,7,3.50,2,100000,50000.00
+bl2,2014,498,Frankfurter Voksbankstadion,Frankfurt,1,6,6.00,0,,
+bl2,2019,1169,,Stuttgart,1,3,3.00,1,49670,49670.00
+bl2,2011,484,Wedaustadion,Duisburg,3,9,3.00,3,43771,14590.33
+bl2,2013,798,Trolli Arena,Fürth,14,37,2.64,14,166485,11891.79
+bl1,2019,966,Schwarzwald-Stadion,Freiburg,4,9,2.25,4,95500,23875.00
+bl2,2012,658,Stadio der Freundschaft,Cottbus,1,1,1.00,1,8820,8820.00
+bl1,2012,385,Arena Auf Schalke,Gelsenkirchen,1,2,2.00,1,61673,61673.00
+bl1,2011,153,"",Mainz,1,4,4.00,0,,
+bl2,2010,64,Energieteam Arena,Paderborn,3,6,2.00,3,30210,10070.00
+bl1,2014,944,HDI-Arena,Hannover,3,7,2.33,0,,
+bl2,2015,411,Voith-Arena,Heidenheim,3,7,2.33,0,,
+bl2,2013,815,An der Alten Försterei,Berlin,10,31,3.10,10,199414,19941.40
+bl2,2010,74,Wildparkstadion,Karlsruhe,7,24,3.43,7,82891,11841.57
+bl2,2013,427,Rhein-Energie-Stadion,Köln,2,7,3.50,2,492400,246200.00
+bl1,2014,979,"",Augsburg,12,32,2.67,0,,
+bl1,2020,82,Alte Försterei,Berlin,1,4,4.00,1,4500,4500.00
+bl2,2014,598,Sparkassen-Erzgebirgsstadion,Aue,1,1,1.00,0,,
+bl2,2014,53,ESPRIT Arena,Düsseldorf,1,4,4.00,0,,
+bl1,2013,511,WIRSOL Rhein-Neckar-Arena,Sinsheim,16,74,4.63,16,427263,26703.94
+bl2,2014,354,Audi-Sportpark,Ingolstadt,2,6,3.00,0,,
+bl2,2013,366,Trolli-Arena,Fürth,3,8,2.67,3,36375,12125.00
+bl1,2014,494,SGL Arena,Augsburg,5,17,3.40,1,40000,40000.00
+bl1,2012,656,Imtech-Arena,Stadt,1,1,1.00,1,53121,53121.00
+bl2,2019,411,Voith-Arena,Heidenheim,1,4,4.00,0,,
+bl1,2019,182,Stadion an der Alten Försterei,Berlin,3,9,3.00,3,64374,21458.00
+bl1,2021,1091,,"",3,9,3.00,0,,
+bl2,2010,170,Schüco-Arena,Bielefeld,1,3,3.00,1,11453,11453.00
+bl1,2014,785, Coface Arena,Mainz,2,2,1.00,0,,
+bl1,2011,434,Wirsol Rhein-Neckar-Arena,Hoffenheim,4,11,2.75,3,73650,24550.00
+bl1,2012,670,Volkswagen-Arena,Stadt,1,4,4.00,1,25000,25000.00
+bl1,2013,20,Volkswagen Arena ,Wolfsburg,17,59,3.47,17,477729,28101.71
+bl1,2010,73,Millerntor-Stadion,Hamburg,5,17,3.40,5,96176,19235.20
+bl2,2011,423,Glücksgas-Stadion,Dresden,2,7,3.50,2,55315,27657.50
+bl1,2010,26,badenova Stadion,Freiburg,7,26,3.71,7,140300,20042.86
+bl1,2017,22,Olympiastadion,Berlin,17,50,2.94,17,770422,45318.94
+bl2,2017,815,An der Alten Försterei,Berlin,16,46,2.88,16,341362,21335.13
+bl1,2015,427,Rhein-Energie-Stadion,Köln,1,4,4.00,1,50000,50000.00
+bl2,2011,34,Allianz Arena,München,3,10,3.33,2,46700,23350.00
+bl2,2025,881,Böllenfalltor,Darmstadt,2,3,1.50,0,,
+bl1,2012,669,Allianz-Arena,"",1,2,2.00,1,71000,71000.00
+bl2,2022,16,Hardtwaldstadion,Sandhausen,1,5,5.00,0,,
+bl2,2012,412,Schauinsland-Reisen-Arena,Duisburg,11,32,2.91,10,135927,13592.70
+bl2,2019,997,Continental Arena,Regensburg,1,2,2.00,1,11013,11013.00
+bl1,2012,643,Mercedes-Benz-Arena,"",3,6,2.00,3,147541,49180.33
+bl1,2011,490,Mega Solar Stadion,Freiburg,2,4,2.00,1,22000,22000.00
+bl2,2011,84,Stadion der Freundschaft,Cottbus,2,4,2.00,2,14000,7000.00
+bl1,2019,403,Veltins-Arena,Gelsenkirchen,1,0,0.00,1,62271,62271.00
+bl1,2016,509,RheinEnergieStadion ,Köln,4,15,3.75,4,192000,48000.00
+bl1,2014,978,Rhein Energie Stadion,Köln			,1,3,3.00,0,,
+bl2,2024,1742,Avnet Arena,Magdeburg,1,0,0.00,0,,
+bl1,2012,648,SGL-Arena,"",3,10,3.33,3,86320,28773.33
+bl2,2010,25,rewirpower Stadion,Bochum,1,2,2.00,1,10110,10110.00
+bl1,2012,429,Coface-Arena,Mainz,12,31,2.58,12,365108,30425.67
+bl2,2012,787,Volksbank Stadion,Frankfurt,4,11,2.75,4,26846,6711.50
+bl1,2019,444,Borussia-Park,Mönchengladbach,4,11,2.75,3,143919,47973.00
+bl1,2010,83,Fritz Walter Stadion,Kaiserslautern,5,11,2.20,5,229628,45925.60
+bl2,2025,1821,Heinz-von-Heiden-Arena,Hannover,6,14,2.33,0,,
+bl1,2012,425,AWD-Arena,Hannover,6,30,5.00,6,288000,48000.00
+bl1,2011,465,Coface Arena,Mainz,5,17,3.40,3,100000,33333.33
+bl2,2014,815,An der Alten Försterei,Berlin,3,9,3.00,1,20500,20500.00
+bl1,2013,28,BayArena,Leverkusen,17,57,3.35,17,483689,28452.29
+bl1,2015,20,Volkswagen Arena ,Wolfsburg,1,3,3.00,1,29126,29126.00
+bl1,2014,20,Volkswagen Arena ,Wolfsburg,5,16,3.20,0,,
+bl2,2010,53,ESPRIT Arena,Düsseldorf,1,3,3.00,1,22200,22200.00
+bl2,2012,421,Stadion,Stadt,1,2,2.00,1,41800,41800.00
+bl1,2017,492,Weser-Stadion,Bremen,17,37,2.18,17,693892,40817.18
+bl2,2016,710,Stadion Nürnberg,Nürnberg,3,7,2.33,3,77152,25717.33
+bl1,2019,1202,,München,1,2,2.00,0,,
+bl2,2011,89,Tivoli,Aachen,1,2,2.00,1,13922,13922.00
+bl1,2016,1096,BayArena,Leverfkusen,1,3,3.00,1,28882,28882.00
+bl1,2018,1029,WWK Arena,Augsburg,1,2,2.00,0,,
+bl2,2017,948,Merck-Stadion am Böllenfalltor,Darmstadt,17,51,3.00,17,270996,15940.94
+bl1,2014,29,AWD Arena,Hannover,1,2,2.00,0,,
+bl2,2013,339,Scholz-Arena,Aalen,2,2,1.00,2,10692,5346.00
+bl1,2018,24,Rhein Neckar Arena,Sinsheim,5,15,3.00,0,,
+bl1,2017,20,Volkswagen Arena ,Wolfsburg,16,47,2.94,16,409617,25601.06
+bl1,2014,28,BayArena,Leverkusen,6,18,3.00,1,29714,29714.00
+bl2,2015,182,Stadion an der Alten Försterei,Berlin,1,2,2.00,0,,
+bl2,2012,356,Frankfurter Volksbank-Stadion,Frankfurt,1,1,1.00,1,3383,3383.00
+bl2,2015,82,Alte Försterei,Berlin,1,4,4.00,0,,
+bl1,2019,35,Signal Iduna Park,Dortmund,4,21,5.25,4,324295,81073.75
+bl1,2015,1030,Volksparkstadion,Hamburg,2,3,1.50,1,57000,57000.00
+bl2,2010,89,Tivoli,Aachen,4,14,3.50,4,69618,17404.50
+bl1,2018,1296,,sorry,1,2,2.00,0,,
+bl2,2015,665,Alianz-Arena,München,2,7,3.50,0,,
+bl2,2019,1172,Bremer Brücke,Osnabrück,1,1,1.00,0,,
+bl1,2012,20,Volkswagen Arena ,Wolfsburg,4,8,2.00,4,102082,25520.50
+bl1,2014,513,"",Berlin,11,20,1.82,0,,
+bl2,2012,767,Fritz-Walter-Stadion,"",1,3,3.00,1,32925,32925.00
+bl2,2015,85,Schüco Arena,Bielefeld,2,4,2.00,0,,
+bl2,2012,730,Betzenberg,Kaiserslautern,4,14,3.50,4,163734,40933.50
+bl1,2019,509,RheinEnergieStadion ,Köln,4,14,3.50,4,199100,49775.00
+bl1,2012,34,Allianz Arena,München,5,21,4.20,5,355000,71000.00
+bl2,2022,437,Fritz-Walter-Stadion,Kaiserslautern,2,8,4.00,0,,
+bl1,2022,1091,,"",1,4,4.00,0,,
+bl1,2012,661,Trolli-Arena,"",3,9,3.00,3,51045,17015.00
+bl1,2014,427,Rhein-Energie-Stadion,Köln,1,1,1.00,1,49500,49500.00
+bl1,2012,36,Weserstadion,Bremen,10,32,3.20,10,405498,40549.80
+bl1,2020,966,Schwarzwald-Stadion,Freiburg,3,8,2.67,0,,
+bl1,2015,444,Borussia-Park,Mönchengladbach,1,4,4.00,1,54010,54010.00
+bl2,2011,498,Frankfurter Voksbankstadion,Frankfurt,1,2,2.00,0,,
+bl1,2014,844,"",Gladbach,11,32,2.91,0,,
+bl1,2010,35,Signal Iduna Park,Dortmund,9,20,2.22,9,622132,69125.78
+bl1,2020,764,Signal-Iduna Park,Dortmund,1,5,5.00,0,,
+bl1,2016,32,Borussia Park,Mönchengladbach,2,8,4.00,2,106197,53098.50
+bl2,2014,10,Erzgebirgsstadion ,Aue,2,9,4.50,0,,
+bl2,2014,943,Frankfurter Volksbank Stadion,Frankfurt am Main,1,3,3.00,0,,
+bl2,2014,441,Stadion am Böllenfalltor,Darmstadt,5,15,3.00,1,16150,16150.00
+bl1,2012,764,Signal-Iduna Park,Dortmund,1,5,5.00,1,80100,80100.00
+bl2,2011,513,"",Berlin,1,4,4.00,0,,
+bl1,2016,20,Volkswagen Arena ,Wolfsburg,3,10,3.33,3,73500,24500.00
+bl1,2018,184,Signal-Iduna-Park,Dortmund,1,2,2.00,1,81365,81365.00
+bl1,2022,30,Commerzbank Arena,Frankfurt,1,7,7.00,0,,
+bl2,2012,772,Sparkassen-Ergebirge-Stadion,Aue,1,2,2.00,1,5000,5000.00
+bl1,2011,432,Easy-Credit-Stadion,Nürnberg,4,11,2.75,3,128994,42998.00
+bl1,2020,1291,PreZero Arena,Sinsheim,3,5,1.67,1,6300,6300.00
+bl1,2015,28,BayArena,Leverkusen,2,6,3.00,2,55915,27957.50
+bl2,2017,1113,Max Morlock Stadion,Nürnberg,1,4,4.00,1,29813,29813.00
+bl1,2016,1030,Volksparkstadion,Hamburg,13,35,2.69,12,625003,52083.58
+bl1,2011,34,Allianz Arena,München,3,11,3.67,1,69000,69000.00
+bl1,2017,1029,WWK Arena,Augsburg,14,39,2.79,14,391953,27996.64
+bl1,2010,23,Bruchwegstadion,Mainz,5,14,2.80,5,101300,20260.00
+bl1,2011,52,"","",7,17,2.43,0,,
+bl1,2016,489,"",Leverkusen,1,0,0.00,0,,
+bl1,2020,34,Allianz Arena,München,4,24,6.00,0,,
+bl1,2014,843,"",Freiburg,12,34,2.83,0,,
+bl2,2014,787,Volksbank Stadion,Frankfurt,1,0,0.00,1,6041,6041.00
+bl2,2016,944,HDI-Arena,Hannover,1,1,1.00,1,34000,34000.00
+bl2,2014,602,Stadion am Millerntor,Hamburg,1,1,1.00,0,,
+bl2,2022,467,MDCC-Arena,Magdeburg,3,6,2.00,0,,
+bl2,2010,190,Rewirpower-Stadion,Bochum,3,8,2.67,3,28676,9558.67
+bl2,2017,1094,DDV-Stadion,Dresden,17,46,2.71,17,476286,28016.82
+bl2,2011,178,Allianz-Arena,München,1,4,4.00,1,24600,24600.00
+bl2,2020,74,Wildparkstadion,Karlsruhe,1,1,1.00,1,1800,1800.00
+bl2,2022,798,Trolli Arena,Fürth,1,3,3.00,0,,
+bl2,2020,948,Merck-Stadion am Böllenfalltor,Darmstadt,1,0,0.00,1,1741,1741.00
+bl2,2013,409,rewirpowerSTADION,Bochum,17,40,2.35,16,261026,16314.13
+bl1,2016,966,Schwarzwald-Stadion,Freiburg,11,32,2.91,11,263300,23936.36
+bl2,2014,16,Hardtwaldstadion,Sandhausen,4,9,2.25,0,,
+bl1,2011,427,Rhein-Energie-Stadion,Köln,4,9,2.25,4,189700,47425.00
+bl1,2018,966,Schwarzwald-Stadion,Freiburg,6,17,2.83,1,24000,24000.00
+bl1,2012,693,Dreisamstadion,Freiburg,1,3,3.00,1,24000,24000.00
+bl2,2015,16,Hardtwaldstadion,Sandhausen,4,12,3.00,1,4753,4753.00
+bl1,2019,1010,Benteler Arena,Paderborn,4,17,4.25,4,58315,14578.75
+bl1,2015,30,Commerzbank Arena,Frankfurt,1,2,2.00,1,46000,46000.00
+bl2,2010,357,Osnatel-Arena,Osnabrück,3,10,3.33,3,40300,13433.33
+bl1,2019,28,BayArena,Leverkusen,4,13,3.25,3,80932,26977.33
+bl1,2012,426,Mercedes-Benz-Arena,Stuttgart,6,18,3.00,6,314090,52348.33
+bl1,2024,32,Borussia Park,Mönchengladbach,1,5,5.00,0,,
+bl2,2011,81,DKB-Arena,Rostock,4,5,1.25,4,60900,15225.00
+bl2,2011,52,"","",4,13,3.25,0,,
+bl1,2012,403,Veltins-Arena,Gelsenkirchen,10,38,3.80,9,552047,61338.56
+bl2,2012,178,Allianz-Arena,München,3,4,1.33,3,73400,24466.67
+bl2,2015,83,Fritz Walter Stadion,Kaiserslautern,1,2,2.00,0,,
+bl1,2015,887,Commerzbank-Arena,Frankfurt am Main,1,2,2.00,0,,
+bl2,2012,22,Olympiastadion,Berlin,11,32,2.91,11,433427,39402.45
+bl1,2021,1461,"","",1,5,5.00,0,,
+bl1,2016,403,Veltins-Arena,Gelsenkirchen,12,27,2.25,12,717700,59808.33
+bl2,2025,1093,Vonovia Ruhrstadion,Bochum,2,5,2.50,0,,
+bl2,2010,164,Impuls-Arena,Augsburg,2,1,0.50,2,34234,17117.00
+bl1,2016,1081,Opel-Arena,Mainz,9,35,3.89,9,254920,28324.44
+bl1,2019,1316,Veltins Arena,Geldenkirchen,1,5,5.00,1,61433,61433.00
+bl2,2014,799,Scholz Arena,Aalen,4,10,2.50,0,,
+bl2,2015,53,ESPRIT Arena,Düsseldorf,3,6,2.00,1,30416,30416.00
+bl1,2012,660,Coface-Arena,"",2,6,3.00,2,59457,29728.50
+bl2,2013,171,Millerntor,Hamburg,3,5,1.67,3,84963,28321.00
+bl2,2017,598,Sparkassen-Erzgebirgsstadion,Aue,17,38,2.24,17,151420,8907.06
+bl1,2022,82,Alte Försterei,Berlin,3,9,3.00,2,44024,22012.00
+bl2,2014,82,Alte Försterei,Berlin,1,2,2.00,0,,
+bl2,2016,34,Allianz Arena,München,4,7,1.75,4,121800,30450.00
+bl2,2011,74,Wildparkstadion,Karlsruhe,2,9,4.50,2,36735,18367.50
+bl2,2013,84,Stadion der Freundschaft,Cottbus,16,49,3.06,16,153956,9622.25
+bl1,2012,435,Volkswagen-Arena,Wolfsburg,3,8,2.67,3,77000,25666.67
+bl2,2017,1093,Vonovia Ruhrstadion,Bochum,17,38,2.24,17,283606,16682.71
+bl1,2014,980,"",Hoffenheim,11,36,3.27,0,,
+bl2,2013,701,Volksbank-Stadion,Frankfurt,10,30,3.00,10,74537,7453.70
+bl2,2013,34,Allianz Arena,München,17,39,2.29,17,325921,19171.82
+bl1,2018,22,Olympiastadion,Berlin,4,11,2.75,0,,
+bl2,2016,426,Mercedes-Benz-Arena,Stuttgart,1,2,2.00,1,50000,50000.00
+bl1,2014,36,Weserstadion,Bremen,6,11,1.83,2,82384,41192.00
+bl2,2011,10,Erzgebirgsstadion ,Aue,1,3,3.00,1,7300,7300.00
+bl2,2011,412,Schauinsland-Reisen-Arena,Duisburg,1,3,3.00,1,15017,15017.00
+bl1,2022,511,WIRSOL Rhein-Neckar-Arena,Sinsheim,2,6,3.00,2,55177,27588.50
+bl1,2022,1081,Opel-Arena,Mainz,2,6,3.00,2,60105,30052.50
+bl1,2014,430,"",Hamburg,12,25,2.08,0,,
+bl1,2011,33,Veltins Arena,Gelsenkirchen,2,6,3.00,2,120557,60278.50
+bl2,2025,403,Veltins-Arena,Gelsenkirchen,1,3,3.00,0,,
+bl2,2012,1,Jahnstadion,Regensburg,5,18,3.60,5,33498,6699.60
+bl2,2022,73,Millerntor-Stadion,Hamburg,5,11,2.20,2,58661,29330.50
+bl1,2020,1029,WWK Arena,Augsburg,1,2,2.00,1,6000,6000.00
+bl1,2015,29,AWD Arena,Hannover,1,1,1.00,0,,
+bl1,2013,183,Commerzbank-Arena,Frankfurt,17,46,2.71,17,770310,45312.35
+bl2,2014,942, Eintracht-Stadion,Braunschweig,1,1,1.00,0,,
+bl1,2014,362,Imtech-Arena,Hamburg,1,1,1.00,1,57000,57000.00
+bl1,2016,183,Commerzbank-Arena,Frankfurt,13,30,2.31,13,632800,48676.92
+bl2,2016,16,Hardtwaldstadion,Sandhausen,1,2,2.00,1,4783,4783.00
+bl2,2012,642,Glücksgas Stadion,Dresden,5,14,2.80,4,116364,29091.00
+bl1,2012,654,Mercedes-Benz-Arena,Stadt,2,10,5.00,2,97400,48700.00
+bl1,2010,178,Allianz-Arena,München,1,3,3.00,1,69000,69000.00
+bl1,2018,845,HDI Arena,Hannover,6,14,2.33,1,44500,44500.00
+bl1,2020,427,Rhein-Energie-Stadion,Köln,1,4,4.00,0,,
+bl2,2011,514,ESPRIT arena,"",1,2,2.00,0,,
+bl1,2018,492,Weser-Stadion,Bremen,1,4,4.00,1,41000,41000.00
+bl2,2010,79,MSV Arena,Duisburg,2,8,4.00,2,30417,15208.50
+bl1,2014,188,Rhein-Neckar-Arena,Hoffenheim,6,21,3.50,0,,
+bl1,2019,491,Alianz Arena,München,1,4,4.00,0,,
+bl2,2012,52,"","",101,276,2.73,62,964625,15558.47
+bl1,2022,33,Veltins Arena,Gelsenkirchen,2,7,3.50,2,123842,61921.00
+bl2,2012,723,Millerntorstadion,Hamburg,2,4,2.00,2,41700,20850.00
+bl1,2014,845,HDI Arena,Hannover,1,1,1.00,1,42200,42200.00
+bl1,2014,436,Stadion im Borussia-Park,Gladbach,1,4,4.00,1,52409,52409.00
+bl1,2010,188,Rhein-Neckar-Arena,Hoffenheim,4,11,2.75,4,120600,30150.00
+bl2,2022,19,Holstein-Stadion ,Kiel,2,8,4.00,0,,
+bl1,2010,24,Rhein Neckar Arena,Sinsheim,1,5,5.00,1,30150,30150.00
+bl2,2020,1030,Volksparkstadion,Hamburg,1,3,3.00,1,1000,1000.00
+bl2,2010,22,Olympiastadion,Berlin,5,18,3.60,5,213873,42774.60
+bl1,2022,34,Allianz Arena,München,2,14,7.00,2,150000,75000.00
+bl1,2012,30,Commerzbank Arena,Frankfurt,1,3,3.00,0,,
+bl2,2016,836,SchücoArena,Bielefeld,1,3,3.00,1,15645,15645.00
+bl2,2014,847,Erzgebirgstadion,Aue,1,3,3.00,1,8000,8000.00
+bl1,2018,478,Red Bull Arena,Leipzig,6,20,3.33,1,41939,41939.00
+bl1,2013,403,Veltins-Arena,Gelsenkirchen,16,52,3.25,15,923397,61559.80
+bl1,2012,653,Allianz Arena,"",1,2,2.00,1,71000,71000.00
+bl2,2020,73,Millerntor-Stadion,Hamburg,1,6,6.00,1,2622,2622.00
+bl1,2014,465,Coface Arena,Mainz,2,3,1.50,0,,
+bl1,2015,32,Borussia Park,Mönchengladbach,1,3,3.00,1,49000,49000.00
+bl2,2016,52,"","",28,82,2.93,28,666915,23818.39
+bl1,2015,789,Müngersdorfer Stadion,Köln,1,2,2.00,1,46000,46000.00
+bl2,2013,836,SchücoArena,Bielefeld,14,34,2.43,14,250948,17924.86
+bl2,2012,774,Revirpower-Stadion,Bochum,1,4,4.00,1,14100,14100.00
+bl2,2012,796,St. d. Freundschaft,Cottbus,1,2,2.00,1,7000,7000.00
+bl1,2010,28,BayArena,Leverkusen,3,14,4.67,3,87210,29070.00
+bl1,2017,509,RheinEnergieStadion ,Köln,17,50,2.94,17,828200,48717.65
+bl1,2014,426,Mercedes-Benz-Arena,Stuttgart,1,4,4.00,1,40000,40000.00
+bl2,2011,354,Audi-Sportpark,Ingolstadt,1,0,0.00,1,6043,6043.00
+bl1,2014,613,"",Stuttgart,12,31,2.58,0,,
+bl2,2013,642,Glücksgas Stadion,Dresden,16,47,2.94,16,431201,26950.06
+bl2,2019,1092,Sportpark Ronhof Thomas Sommer,Fürth,1,0,0.00,0,,
+bl1,2016,28,BayArena,Leverkusen,12,42,3.50,12,340464,28372.00
+bl2,2016,1107,Sportpark Ronhof | Thomas Sommer,Fürth,1,0,0.00,1,8035,8035.00
+bl1,2010,21,easyCredit Stadion,Nürnberg,6,18,3.00,6,208166,34694.33
+bl1,2020,493,Mercedes-Benz Arena,Stuttgart,2,7,3.50,0,,
+bl1,2020,478,Red Bull Arena,Leipzig,3,10,3.33,1,8500,8500.00
+bl2,2014,74,Wildparkstadion,Karlsruhe,3,5,1.67,1,17000,17000.00
+bl2,2011,420,"",Cottbus,1,5,5.00,1,12000,12000.00
+bl1,2013,184,Signal-Iduna-Park,Dortmund,17,60,3.53,17,1365050,80297.06
+bl1,2022,1029,WWK Arena,Augsburg,3,10,3.33,2,61320,30660.00
+bl2,2011,167,Esprit-Arena,Düsseldorf,1,4,4.00,1,28300,28300.00
+bl1,2022,36,Weserstadion,Bremen,2,8,4.00,2,82000,41000.00
+bl2,2017,354,Audi-Sportpark,Ingolstadt,2,10,5.00,2,23273,11636.50
+bl1,2016,1084,Jonathan-Heimes-Stadion am Böllenfalltor	,Darmstadt,1,4,4.00,1,16000,16000.00
+bl1,2010,36,Weserstadion,Bremen,5,21,4.20,5,141300,28260.00
+bl1,2015,597,Audi Sportpark,Ingolstadt,1,4,4.00,1,15100,15100.00
+bl2,2014,25,rewirpower Stadion,Bochum,2,4,2.00,0,,
+bl1,2020,36,Weserstadion,Bremen,4,17,4.25,1,0,0.00
+bl2,2014,171,Millerntor,Hamburg,2,5,2.50,1,27500,27500.00
+bl1,2013,22,Olympiastadion,Berlin,16,42,2.63,16,830167,51885.44
+bl2,2015,966,Schwarzwald-Stadion,Freiburg,1,9,9.00,0,,
+bl2,2014,73,Millerntor-Stadion,Hamburg,1,1,1.00,0,,
+bl2,2012,16,Hardtwaldstadion,Sandhausen,10,25,2.50,10,56550,5655.00
+bl1,2013,428,SGL-Arena,Augsburg,1,3,3.00,1,30660,30660.00
+bl1,2020,188,Rhein-Neckar-Arena,Hoffenheim,1,5,5.00,1,6000,6000.00
+bl1,2014,977,Olympiastadion,Berlin			,1,5,5.00,0,,
+bl1,2015,441,Stadion am Böllenfalltor,Darmstadt,1,4,4.00,1,17000,17000.00
+bl2,2013,722,Benteler-Arena,Paderborn,17,46,2.71,17,186969,10998.18
+bl2,2012,799,Scholz Arena,Aalen,4,12,3.00,4,34152,8538.00
+bl1,2012,404,Imtech Arena,Hamburg ,6,14,2.33,6,321856,53642.67
+bl2,2025,1295,Merkur Spielarena,Düsseldorf,1,1,1.00,0,,
+bl1,2017,444,Borussia-Park,Mönchengladbach,17,48,2.82,17,869338,51137.53
+bl1,2011,508,Gottlieb-Daimler-Stadion,Stuttgart,1,0,0.00,1,50000,50000.00
+bl1,2010,30,Commerzbank Arena,Frankfurt,5,10,2.00,5,233500,46700.00
+bl2,2010,10,Erzgebirgsstadion ,Aue,2,6,3.00,2,20600,10300.00
+bl2,2014,61,Eintrachtstadion,Braunschweig,1,3,3.00,0,,
+bl1,2017,33,Veltins Arena,Gelsenkirchen,1,2,2.00,1,61515,61515.00
+bl1,2014,789,Müngersdorfer Stadion,Köln,1,2,2.00,1,50000,50000.00
+bl2,2011,30,Commerzbank Arena,Frankfurt,2,5,2.50,2,56100,28050.00
+bl1,2018,1295,Merkur Spielarena,Düsseldorf,1,4,4.00,1,52000,52000.00
+bl1,2015,178,Allianz-Arena,München,1,5,5.00,1,75000,75000.00
+bl1,2022,509,RheinEnergieStadion ,Köln,2,2,1.00,2,100000,50000.00
+bl1,2010,27,HSH Nordbank Arena ,Hamburg,4,15,3.75,4,164231,41057.75
+bl1,2016,511,WIRSOL Rhein-Neckar-Arena,Sinsheim,13,38,2.92,13,368081,28313.92
+bl1,2020,509,RheinEnergieStadion ,Köln,1,1,1.00,1,0,0.00
+bl1,2014,985,Borussia Park,Gladbach		,1,1,1.00,0,,
+bl1,2022,1474,"","",1,3,3.00,0,,
+bl2,2016,411,Voith-Arena,Heidenheim,2,5,2.50,2,24400,12200.00
+bl2,2012,354,Audi-Sportpark,Ingolstadt,9,19,2.11,9,61642,6849.11
+bl1,2020,429,Coface-Arena,Mainz,1,5,5.00,0,,
+bl1,2021,444,Borussia-Park,Mönchengladbach,1,2,2.00,1,23000,23000.00
+bl1,2022,183,Commerzbank-Arena,Frankfurt,2,4,2.00,2,100000,50000.00
+bl1,2014,719,"",Hannover,12,36,3.00,0,,
+bl1,2018,764,Signal-Iduna Park,Dortmund,1,7,7.00,0,,
+bl1,2012,666,Commerzbankarena,Frankfurt,1,2,2.00,1,45000,45000.00
+bl2,2022,411,Voith-Arena,Heidenheim,2,13,6.50,1,15000,15000.00
+bl1,2017,493,Mercedes-Benz Arena,Stuttgart,17,27,1.59,17,958410,56377.06
+bl2,2014,597,Audi Sportpark,Ingolstadt,2,7,3.50,1,15000,15000.00
+bl1,2020,1362,,"",1,3,3.00,0,,
+bl1,2011,429,Coface-Arena,Mainz,4,11,2.75,4,131577,32894.25
+bl1,2020,33,Veltins Arena,Gelsenkirchen,3,9,3.00,0,,
+bl1,2012,366,Trolli-Arena,Fürth,4,5,1.25,4,69700,17425.00
+bl2,2021,1315,Merkur Spiel-Arena,Düsseldorf,1,1,1.00,1,750,750.00
+bl1,2020,37,Mercedes Benz Arena ,Stuttgart,1,4,4.00,0,,
+bl1,2019,1217,,Mönchengladbach,1,3,3.00,0,,
+bl1,2014,722,Benteler-Arena,Paderborn,6,17,2.83,1,14630,14630.00
+bl1,2013,800,Grundig Stadion,Nürnberg,17,48,2.82,17,684398,40258.71
+bl1,2012,674,Imtech-Arena,"",3,10,3.33,3,160000,53333.33
+bl1,2010,29,AWD Arena,Hannover,7,18,2.57,7,261702,37386.00
+bl1,2011,495,ReinEnergieStadion,Köln,2,3,1.50,1,48000,48000.00
+bl1,2020,28,BayArena,Leverkusen,4,11,2.75,0,,
+bl2,2015,433,Badenova-Stadion,Freiburg,2,4,2.00,0,,
+bl1,2012,362,Imtech-Arena,Hamburg,3,4,1.33,3,163523,54507.67
+bl1,2014,433,Badenova-Stadion,Freiburg,1,4,4.00,0,,
+bl1,2014,984,Veltins Arena,Schalke,4,10,2.50,0,,
+bl2,2014,798,Trolli Arena,Fürth,3,12,4.00,1,14035,14035.00
+bl1,2014,166,"",Köln,12,29,2.42,0,,
+bl2,2014,411,Voith-Arena,Heidenheim,4,15,3.75,0,,
+bl1,2017,28,BayArena,Leverkusen,17,48,2.82,17,483063,28415.47
+bl1,2015,845,HDI Arena,Hannover,1,3,3.00,1,35600,35600.00
+bl1,2018,1111,Max-Morlock-Stadion,Nürnberg,17,38,2.24,1,44000,44000.00
+bl1,2011,425,AWD-Arena,Hannover,8,27,3.38,3,137315,45771.67
+bl2,2010,34,Allianz Arena,München,2,3,1.50,2,37100,18550.00
+bl1,2014,497,"",Frankfurt,11,38,3.45,0,,
+bl2,2010,165,Energieteam-Arena,Paderborn,3,8,2.67,3,19544,6514.67
+bl1,2018,20,Volkswagen Arena ,Wolfsburg,8,23,2.88,0,,
+bl2,2013,167,Esprit-Arena,Düsseldorf,15,41,2.73,15,508819,33921.27
+bl1,2018,1291,PreZero Arena,Sinsheim,1,4,4.00,1,30000,30000.00
+bl2,2013,82,Alte Försterei,Berlin,2,4,2.00,2,38799,19399.50
+bl2,2011,350,Eintracht-Stadion,Braunschweig,1,4,4.00,1,22167,22167.00
+bl2,2013,787,Volksbank Stadion,Frankfurt,7,15,2.14,7,32351,4621.57
+bl1,2012,692,VW-Arena,Wolfsburg,1,2,2.00,1,29723,29723.00
+bl2,2020,1098,Hamburg,Volksparkstadion,1,3,3.00,0,,
+bl2,2016,1095,Neckarstadion,Stuttgart,1,2,2.00,1,38200,38200.00
+bl1,2016,573,"",München,1,3,3.00,0,,
+bl1,2012,720,Städtisches Stadion,Nürnberg,1,2,2.00,1,40000,40000.00
+bl1,2014,709, Mercedes-Benz Arena,Stuttgart,1,1,1.00,0,,
+bl1,2020,444,Borussia-Park,Mönchengladbach,1,2,2.00,0,,
+bl2,2015,777,Millerntor Stadion,Hamburg,2,7,3.50,0,,
+bl1,2014,429,Coface-Arena,Mainz,1,3,3.00,1,30000,30000.00
+bl2,2020,350,Eintracht-Stadion,Braunschweig,1,0,0.00,1,3000,3000.00
+bl1,2012,494,SGL Arena,Augsburg,7,15,2.14,7,206255,29465.00
+bl1,2018,36,Weserstadion,Bremen,5,18,3.60,0,,
+bl2,2025,19,Holstein-Stadion ,Kiel,7,17,2.43,0,,
+bl2,2012,766,Sparkassen-Erzgebirgestadion,"",1,2,2.00,1,6500,6500.00
+bl1,2010,33,Veltins Arena,Gelsenkirchen,5,15,3.00,5,243899,48779.80
+bl1,2014,983, Veltins Arena,Schalke,1,2,2.00,0,,
+bl1,2012,776,Mage-Solar-Stadion,Freiburg,1,0,0.00,0,,
+bl2,2012,630,Glückgas Stadion,Dresden,1,4,4.00,1,9772,9772.00
+bl1,2012,516,MAGE SOLAR Stadion,Freiburg,6,14,2.33,6,142600,23766.67
+bl2,2020,1315,Merkur Spiel-Arena,Düsseldorf,1,1,1.00,1,6000,6000.00
+bl2,2016,723,Millerntorstadion,Hamburg,1,2,2.00,1,29500,29500.00
+bl1,2015,22,Olympiastadion,Berlin,2,2,1.00,2,91572,45786.00
+bl1,2012,465,Coface Arena,Mainz,1,2,2.00,1,28463,28463.00
+bl1,2013,404,Imtech Arena,Hamburg ,16,54,3.38,16,828954,51809.63
+bl1,2022,32,Borussia Park,Mönchengladbach,2,6,3.00,2,105169,52584.50
+bl1,2017,35,Signal Iduna Park,Dortmund,17,61,3.59,17,1349719,79395.24
+bl1,2012,183,Commerzbank-Arena,Frankfurt,8,24,3.00,8,396500,49562.50
+bl1,2014,30,Commerzbank Arena,Frankfurt,6,24,4.00,0,,
+bl2,2011,485,AA,München,1,3,3.00,1,31000,31000.00
+bl1,2016,1085,Schwarzwald-Stadion	,Freiburg,1,3,3.00,1,24000,24000.00
+bl1,2014,974,Signal Iduna Park,Dortmund	,2,2,1.00,0,,
+bl1,2016,597,Audi Sportpark,Ingolstadt,3,14,4.67,3,44200,14733.33
+bl2,2015,1010,Benteler Arena,Paderborn,1,1,1.00,0,,
+bl1,2018,429,Coface-Arena,Mainz,6,10,1.67,1,28705,28705.00
+bl1,2011,511,WIRSOL Rhein-Neckar-Arena,Sinsheim,3,7,2.33,2,60150,30075.00
+bl2,2012,629,Frankfurter Volksbank Stadion,Frankfurt,2,7,3.50,2,11029,5514.50
+bl1,2017,34,Allianz Arena,München,17,71,4.18,17,1275000,75000.00
+bl2,2016,1094,DDV-Stadion,Dresden,3,6,2.00,3,79404,26468.00
+bl2,2025,74,Wildparkstadion,Karlsruhe,6,23,3.83,0,,
+bl2,2013,509,RheinEnergieStadion ,Köln,15,31,2.07,15,698600,46573.33
+bl2,2012,73,Millerntor-Stadion,Hamburg,7,27,3.86,7,189328,27046.86
+bl1,2011,444,Borussia-Park,Mönchengladbach,5,11,2.20,3,160049,53349.67
+bl2,2025,722,Benteler-Arena,Paderborn,7,19,2.71,1,1,1.00
+bl1,2012,492,Weser-Stadion,Bremen,1,4,4.00,1,40172,40172.00
+bl2,2012,10,Erzgebirgsstadion ,Aue,1,1,1.00,1,15711,15711.00
+bl2,2012,650,Ruhrstadion,"",1,3,3.00,1,15000,15000.00
+bl2,2025,836,SchücoArena,Bielefeld,6,22,3.67,0,,
+bl1,2016,35,Signal Iduna Park,Dortmund,3,7,2.33,3,244080,81360.00
+bl2,2015,350,Eintracht-Stadion,Braunschweig,2,6,3.00,0,,
+bl2,2022,1483,Sportpark Ronhof,Fürth,1,3,3.00,0,,
+bl2,2014,491,Alianz Arena,München,3,8,2.67,0,,
+bl1,2011,509,RheinEnergieStadion ,Köln,2,8,4.00,1,45000,45000.00
+bl1,2010,185,Rhein-Neckar-Arena,Sinsheim,1,2,2.00,1,30150,30150.00
+bl2,2010,409,rewirpowerSTADION,Bochum,1,3,3.00,1,12000,12000.00
+bl2,2011,82,Alte Försterei,Berlin,1,4,4.00,1,15004,15004.00
+bl1,2019,1029,WWK Arena,Augsburg,4,16,4.00,4,114677,28669.25
+bl1,2012,667,Weserstadion,"",1,3,3.00,1,39114,39114.00
+bl2,2025,409,rewirpowerSTADION,Bochum,5,16,3.20,0,,
+bl1,2018,37,Mercedes Benz Arena ,Stuttgart,6,16,2.67,0,,
+bl1,2017,511,WIRSOL Rhein-Neckar-Arena,Sinsheim,17,54,3.18,17,488180,28716.47
+bl2,2022,900,Ostseestadion,Rostock,17,43,2.53,1,25200,25200.00
+bl1,2015,186,Stadion am Bruchweg,Mainz,1,1,1.00,1,27152,27152.00
+bl2,2023,1030,Volksparkstadion,Hamburg,1,2,2.00,1,57000,57000.00
+bl2,2012,165,Energieteam-Arena,Paderborn,1,4,4.00,1,10763,10763.00
+bl1,2020,184,Signal-Iduna-Park,Dortmund,3,10,3.33,2,11800,5900.00
+bl1,2013,516,MAGE SOLAR Stadion,Freiburg,17,55,3.24,17,397700,23394.12
+bl1,2020,80,alter Försterei,Berlin,1,4,4.00,0,,
+bl2,2015,74,Wildparkstadion,Karlsruhe,3,7,2.33,0,,
+bl1,2014,178,Allianz-Arena,München,1,3,3.00,1,71000,71000.00
+bl1,2016,354,Audi-Sportpark,Ingolstadt,10,27,2.70,10,147597,14759.70
+bl1,2011,421,Stadion,Stadt,1,2,2.00,0,,
+bl1,2011,428,SGL-Arena,Augsburg,4,8,2.00,4,120180,30045.00
+bl1,2012,421,Stadion,Stadt,1,6,6.00,0,,
+bl1,2010,31,Rhein Energie Stadion ,Köln,6,18,3.00,6,289900,48316.67
+bl2,2015,800,Grundig Stadion,Nürnberg,5,14,2.80,1,24825,24825.00
+bl2,2017,350,Eintracht-Stadion,Braunschweig,17,38,2.24,17,349260,20544.71
+bl1,2017,966,Schwarzwald-Stadion,Freiburg,17,34,2.00,17,405700,23864.71
+bl2,2012,722,Benteler-Arena,Paderborn,8,14,1.75,8,56686,7085.75
+bl1,2017,435,Volkswagen-Arena,Wolfsburg,1,1,1.00,1,24000,24000.00
+bl1,2020,30,Commerzbank Arena,Frankfurt,1,6,6.00,0,,
+bl2,2012,82,Alte Försterei,Berlin,4,7,1.75,4,75637,18909.25
+bl2,2010,72,Stadion Niederrhein,Oberhausen,3,3,1.00,3,17617,5872.33
+bl1,2018,30,Commerzbank Arena,Frankfurt,5,19,3.80,0,,
+bl1,2014,35,Signal Iduna Park,Dortmund,2,6,3.00,0,,
+bl1,2022,493,Mercedes-Benz Arena,Stuttgart,1,1,1.00,1,44900,44900.00
+bl1,2016,435,Volkswagen-Arena,Wolfsburg,11,19,1.73,11,301323,27393.00
+bl2,2012,701,Volksbank-Stadion,Frankfurt,2,5,2.50,2,10628,5314.00
+bl2,2010,52,"","",2,6,3.00,2,0,0.00
+bl1,2017,183,Commerzbank-Arena,Frankfurt,17,45,2.65,17,835700,49158.82
+bl1,2011,494,SGL Arena,Augsburg,5,9,1.80,4,116443,29110.75
+bl1,2012,645,Stadion im Borussia-Park,"",2,3,1.50,2,96193,48096.50
+bl2,2013,906,Erzgebirg-Stadion,Aue,1,0,0.00,1,7000,7000.00
+bl2,2010,67,Frankfurter VB Stadion,Frankfurt/Main,1,4,4.00,1,5000,5000.00
+bl1,2010,404,Imtech Arena,Hamburg ,2,7,3.50,2,99000,49500.00
+bl2,2014,677,Red-Bull-Arena,Leipzig,2,5,2.50,0,,
+bl2,2015,967,Stadion am Laubenweg,Fürth,3,9,3.00,0,,
+bl2,2025,1002,Ursapharm-Arena an der Kaiserlinde,Elversberg,6,11,1.83,0,,
+bl2,2016,437,Fritz-Walter-Stadion,Kaiserslautern,4,8,2.00,3,69661,23220.33
+bl1,2017,1030,Volksparkstadion,Hamburg,17,36,2.12,17,859009,50529.94
+bl2,2011,183,Commerzbank-Arena,Frankfurt,2,6,3.00,2,88000,44000.00
+bl1,2015,164,Impuls-Arena,Augsburg,1,1,1.00,1,28130,28130.00
+bl1,2012,797,Am Elsterweg,Wolfsburg,4,18,4.50,4,109745,27436.25
+bl2,2015,409,rewirpowerSTADION,Bochum,1,3,3.00,1,23542,23542.00
+bl1,2022,966,Schwarzwald-Stadion,Freiburg,1,3,3.00,1,33500,33500.00
+bl2,2014,616,Wildparkstadion,Kalsruhe,1,1,1.00,0,,
+bl2,2022,836,SchücoArena,Bielefeld,2,8,4.00,0,,
+bl2,2016,350,Eintracht-Stadion,Braunschweig,2,5,2.50,1,23225,23225.00
+bl2,2010,85,Schüco Arena,Bielefeld,2,3,1.50,2,22805,11402.50
+bl1,2010,186,Stadion am Bruchweg,Mainz,1,1,1.00,1,20300,20300.00
+bl1,2014,493,Mercedes-Benz Arena,Stuttgart,3,10,3.33,1,55000,55000.00
+bl1,2011,486,easyCredit-Stadion,Nürnberg,4,7,1.75,3,136120,45373.33
+bl2,2014,478,Red Bull Arena,Leipzig,3,7,2.33,1,21354,21354.00
+bl2,2022,1295,Merkur Spielarena,Düsseldorf,1,4,4.00,0,,
+bl2,2021,33,Veltins Arena,Gelsenkirchen,2,9,4.50,1,19770,19770.00
+bl2,2012,602,Stadion am Millerntor,Hamburg,1,2,2.00,1,18300,18300.00
+bl2,2022,1,Jahnstadion,Regensburg,2,3,1.50,0,,
+bl1,2022,35,Signal Iduna Park,Dortmund,2,10,5.00,2,162730,81365.00
+bl1,2012,52,"","",64,187,2.92,0,,
+bl1,2013,493,Mercedes-Benz Arena,Stuttgart,15,48,3.20,15,762728,50848.53
+bl1,2012,665,Alianz-Arena,München,2,8,4.00,2,142000,71000.00
+bl2,2025,1742,Avnet Arena,Magdeburg,5,21,4.20,0,,
+bl1,2012,29,AWD Arena,Hannover,1,0,0.00,1,46000,46000.00
+bl2,2017,1151,Millerntor-Stadion,Hamburgt,1,2,2.00,1,28742,28742.00
+bl1,2018,983, Veltins Arena,Schalke,7,21,3.00,0,,
+bl2,2012,409,rewirpowerSTADION,Bochum,7,21,3.00,7,120899,17271.29
+bl1,2011,492,Weser-Stadion,Bremen,5,11,2.20,2,82000,41000.00
+bl2,2013,423,Glücksgas-Stadion,Dresden,1,0,0.00,1,27972,27972.00
+bl1,2011,404,Imtech Arena,Hamburg ,5,15,3.00,3,160000,53333.33
+bl1,2019,1291,PreZero Arena,Sinsheim,4,14,3.50,4,106145,26536.25
+bl1,2012,646,MAGE SOLAR Stadion,"",2,3,1.50,2,45000,22500.00
+bl1,2012,662,Esprit-Arena,"",3,9,3.00,3,128426,42808.67
+bl2,2016,1093,Vonovia Ruhrstadion,Bochum,1,2,2.00,1,15294,15294.00
+bl2,2010,87,impuls Arena,Augsburg,1,3,3.00,1,30000,30000.00
+bl1,2011,493,Mercedes-Benz Arena,Stuttgart,3,11,3.67,1,48000,48000.00
+bl1,2012,671,Commerzbank-Arena,"",2,9,4.50,2,98600,49300.00
+bl2,2012,765,Eintracht-Stadion,"",1,2,2.00,1,19850,19850.00
+bl1,2020,178,Allianz-Arena,München,1,7,7.00,0,,
+bl2,2016,1106,Millerntor-Stadion,"""Hamburg",1,0,0.00,1,29085,29085.00
+bl2,2022,74,Wildparkstadion,Karlsruhe,2,8,4.00,0,,
+bl2,2012,628,Städtisches Jahnstadion,Regensburg,2,7,3.50,2,16289,8144.50
+bl2,2014,730,Betzenberg,Kaiserslautern,2,7,3.50,1,31141,31141.00
+bl1,2011,178,Allianz-Arena,München,3,9,3.00,3,207000,69000.00
+bl2,2015,836,SchücoArena,Bielefeld,1,0,0.00,0,,
+bl2,2010,354,Audi-Sportpark,Ingolstadt,5,14,2.80,5,33890,6778.00
+bl1,2012,644,AWD-Arena,"",6,13,2.17,6,251000,41833.33
+bl1,2013,492,Weser-Stadion,Bremen,1,5,5.00,1,38429,38429.00
+bl1,2013,350,Eintracht-Stadion,Braunschweig,17,42,2.47,17,387258,22779.88
+bl1,2020,85,Schüco Arena,Bielefeld,3,4,1.33,0,,
+bl1,2014,810,"",Paderborn,11,35,3.18,0,,
+bl2,2013,598,Sparkassen-Erzgebirgsstadion,Aue,16,47,2.94,16,152450,9528.13
+bl1,2010,37,Mercedes Benz Arena ,Stuttgart,3,9,3.00,3,117500,39166.67
+bl2,2016,74,Wildparkstadion,Karlsruhe,1,2,2.00,1,12710,12710.00
+bl2,2012,437,Fritz-Walter-Stadion,Kaiserslautern,5,9,1.80,5,140918,28183.60
+bl1,2014,495,ReinEnergieStadion,Köln,1,0,0.00,0,,
+bl2,2010,13,osnatel Arena ,Osnabrück,1,5,5.00,1,14400,14400.00
+bl2,2025,1111,Max-Morlock-Stadion,Nürnberg,8,20,2.50,1,30716,30716.00
+bl1,2014,489,"",Leverkusen,11,36,3.27,0,,
+bl1,2013,33,Veltins Arena,Gelsenkirchen,1,1,1.00,1,61973,61973.00
+bl2,2016,946,Flyeralarm Arena,Würzburg,1,0,0.00,1,13000,13000.00
+bl1,2011,184,Signal-Iduna-Park,Dortmund,2,6,3.00,2,159120,79560.00
+bl1,2020,836,SchücoArena,Bielefeld,1,3,3.00,0,,
+bl1,2017,1103,Opel Arena,Mainz,17,43,2.53,17,489027,28766.29
+bl2,2010,169,Niederrheinstadion,Oberhausen,1,1,1.00,1,5000,5000.00
+bl1,2014,487,"",Wolfsburg,11,33,3.00,0,,
+bl1,2016,492,Weser-Stadion,Bremen,13,35,2.69,13,532166,40935.85
+bl1,2012,432,Easy-Credit-Stadion,Nürnberg,2,5,2.50,2,88051,44025.50
+bl2,2017,1104,BWT-Stadion am Hardtwald,Sandhausen,17,34,2.00,17,110300,6488.24
+bl1,2016,1086,Red Bull Arena,Leibzig,1,3,3.00,1,42558,42558.00
+bl1,2011,36,Weserstadion,Bremen,4,16,4.00,4,163401,40850.25
+bl1,2013,465,Coface Arena,Mainz,17,45,2.65,17,526722,30983.65
+bl2,2010,405,Ruhrstadion,Bochum,2,4,2.00,2,38100,19050.00
+bl1,2016,22,Olympiastadion,Berlin,13,28,2.15,13,615153,47319.46
+bl2,2022,948,Merck-Stadion am Böllenfalltor,Darmstadt,1,2,2.00,0,,
+bl2,2015,942, Eintracht-Stadion,Braunschweig,1,3,3.00,0,,
+bl2,2010,182,Stadion an der Alten Försterei,Berlin,2,7,3.50,2,14074,7037.00
+bl1,2017,403,Veltins-Arena,Gelsenkirchen,16,40,2.50,16,980526,61282.88
+bl1,2015,35,Signal Iduna Park,Dortmund,2,6,3.00,2,162718,81359.00
+bl1,2022,516,MAGE SOLAR Stadion,Freiburg,2,3,1.50,2,69400,34700.00
+bl1,2011,35,Signal Iduna Park,Dortmund,6,19,3.17,5,403380,80676.00
+bl1,2011,436,Stadion im Borussia-Park,Gladbach,1,2,2.00,1,48000,48000.00
+bl1,2020,185,Rhein-Neckar-Arena,Sinsheim,1,4,4.00,0,,
+bl1,2013,34,Allianz Arena,München,17,63,3.71,17,1207000,71000.00
+bl1,2011,437,Fritz-Walter-Stadion,Kaiserslautern,8,18,2.25,6,263995,43999.17
+bl2,2010,366,Trolli-Arena,Fürth,4,8,2.00,4,20670,5167.50
+bl2,2025,22,Olympiastadion,Berlin,8,13,1.63,0,,
+bl1,2010,171,Millerntor,Hamburg,1,2,2.00,1,24487,24487.00
+bl1,2017,478,Red Bull Arena,Leipzig,17,60,3.53,17,672637,39566.88
+bl1,2012,668,Frankenstadion,Nürnberg,1,1,1.00,1,37586,37586.00
+bl2,2013,16,Hardtwaldstadion,Sandhausen,17,35,2.06,17,95275,5604.41
+bl1,2019,183,Commerzbank-Arena,Frankfurt,4,16,4.00,3,149400,49800.00
+bl2,2018,82,Alte Försterei,Berlin,1,1,1.00,0,,
+bl2,2012,339,Scholz-Arena,Aalen,4,7,1.75,4,35019,8754.75
+bl1,2016,788,Rheinenergie Stadion,Köln,3,7,2.33,2,96000,48000.00
+bl2,2021,1030,Volksparkstadion,Hamburg,1,3,3.00,1,2000,2000.00
+bl2,2013,178,Allianz-Arena,München,1,4,4.00,1,14100,14100.00
+bl2,2012,427,Rhein-Energie-Stadion,Köln,1,2,2.00,1,23000,23000.00
